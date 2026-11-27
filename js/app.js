@@ -1309,28 +1309,45 @@ document.addEventListener("DOMContentLoaded", () => {
       if (submitBtn) submitBtn.disabled = true;
       if (submitLabel) submitLabel.textContent = "Đang gửi thông tin đăng ký...";
 
-      // Gửi HTTP POST tới Google Apps Script Web App URL (nếu đã cấu hình trong js/data.js)
-      const scriptUrl = (data?.googleSheetConfig?.scriptUrl || "").trim();
-      if (
-        scriptUrl &&
-        scriptUrl !== "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL" &&
-        scriptUrl.startsWith("https://script.google.com/")
-      ) {
-        try {
-          await fetch(scriptUrl, {
-            method: "POST",
-            // Dùng text/plain để tránh lỗi CORS preflight OPTIONS trên Google Apps Script
-            headers: {
-              "Content-Type": "text/plain;charset=utf-8"
-            },
-            body: JSON.stringify(sheetPayload)
-          });
-        } catch (err) {
-          console.error("Lỗi khi gửi dữ liệu lên Google Sheet:", err);
+      // Gửi qua API cùng domain (/api/register -> Google Apps Script -> Google Sheet) để tránh lỗi CORS và kiểm tra phản hồi thực tế
+      let serverSucceeded = false;
+      let serverErrorMessage = "";
+
+      try {
+        const res = await fetch("/api/register", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify(sheetPayload)
+        });
+        const result = await res.json().catch(() => ({}));
+        if (res.ok && result.result === "success") {
+          serverSucceeded = true;
+        } else {
+          serverErrorMessage =
+            result.error ||
+            result.message ||
+            "Không thể lưu thông tin vào Google Sheet. Vui lòng thử lại hoặc nhắn Zalo 035 256 2044.";
         }
+      } catch (err) {
+        console.error("Lỗi khi gửi dữ liệu lên /api/register:", err);
+        serverErrorMessage =
+          "Lỗi kết nối máy chủ khi gửi phiếu đăng ký. Vui lòng thử lại sau ít giây hoặc liên hệ Zalo 035 256 2044.";
       }
 
-      // Lưu bản sao dự phòng vào localStorage của trình duyệt
+      if (submitBtn) submitBtn.disabled = false;
+      if (submitLabel) submitLabel.textContent = "Gửi đăng ký học thử miễn phí";
+
+      if (!serverSucceeded) {
+        if (formErrorMsg) {
+          formErrorMsg.textContent = serverErrorMessage;
+          formErrorMsg.classList.remove("hidden");
+        }
+        return;
+      }
+
+      // Lưu bản sao dự phòng vào localStorage của trình duyệt sau khi server xác nhận thành công
       try {
         const existing = JSON.parse(
           localStorage.getItem("brightchess_trial_registrations") || "[]"
@@ -1343,9 +1360,6 @@ document.addEventListener("DOMContentLoaded", () => {
       } catch (_) {
         // ignore storage errors
       }
-
-      if (submitBtn) submitBtn.disabled = false;
-      if (submitLabel) submitLabel.textContent = "Gửi đăng ký học thử miễn phí";
 
       if (formSuccessSummary) {
         formSuccessSummary.innerHTML = `

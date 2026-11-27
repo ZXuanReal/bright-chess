@@ -197,10 +197,38 @@ function handleApiWishes(req, res) {
   return sendJson(res, 405, { error: "Method Not Allowed" });
 }
 
+const registerHandler = require("./api/register");
+
+function runVercelHandler(handler, req, res) {
+  let rawBody = "";
+  req.on("data", (chunk) => {
+    rawBody += chunk.toString("utf8");
+  });
+  req.on("end", () => {
+    req.body = rawBody;
+    let statusCode = 200;
+    const adaptedRes = {
+      setHeader: (k, v) => res.setHeader(k, v),
+      status: (code) => {
+        statusCode = code;
+        return adaptedRes;
+      },
+      json: (payload) => sendJson(res, statusCode, payload)
+    };
+    Promise.resolve(handler(req, adaptedRes)).catch((err) => {
+      sendJson(res, 500, { result: "error", error: err.message || "Internal Server Error" });
+    });
+  });
+}
+
 ensureWishesStore();
 
 const server = http.createServer((req, res) => {
   const safePath = decodeURIComponent(req.url.split("?")[0]);
+
+  if (safePath === "/api/register") {
+    return runVercelHandler(registerHandler, req, res);
+  }
 
   if (safePath === "/api/wishes") {
     return handleApiWishes(req, res);
