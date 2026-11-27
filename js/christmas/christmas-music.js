@@ -254,8 +254,47 @@
 
   function getTargetVolume() {
     const v = Number(activeConfig?.volume);
-    if (Number.isFinite(v) && v >= 0 && v <= 1) return v;
-    return 0.24;
+    const base = Number.isFinite(v) && v >= 0 && v <= 1 ? v : 0.24;
+    // Loa điện thoại thường nhỏ hơn loa máy tính nên nâng nhẹ âm lượng trên màn hình di động
+    return window.innerWidth < 768 ? Math.min(base * 1.75, 0.52) : base;
+  }
+
+  // Hỗ trợ mở khóa kênh Media trên iOS Safari (kể cả khi iPhone đang bật nút gạt im lặng)
+  let iosSilentUnlocked = false;
+  function unlockIosMediaChannel() {
+    if (iosSilentUnlocked) return;
+    iosSilentUnlocked = true;
+    try {
+      if (navigator.audioSession && "type" in navigator.audioSession) {
+        navigator.audioSession.type = "playback";
+      }
+    } catch (_) {
+      // Bỏ qua trên trình duyệt không hỗ trợ AudioSession API
+    }
+    try {
+      // Phát 1 khung WAV im lặng cực ngắn để iOS chuyển sang kênh media playback
+      const silentWav =
+        "data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA";
+      const dummy = new Audio(silentWav);
+      dummy.setAttribute("playsinline", "");
+      dummy.volume = 0.01;
+      const p = dummy.play();
+      if (p && typeof p.catch === "function") p.catch(() => {});
+    } catch (_) {
+      // Bỏ qua lỗi phụ
+    }
+  }
+
+  function unlockWebAudioBuffer(ctx) {
+    try {
+      const buffer = ctx.createBuffer(1, 1, 22050);
+      const source = ctx.createBufferSource();
+      source.buffer = buffer;
+      source.connect(ctx.destination);
+      source.start(0);
+    } catch (_) {
+      // Bỏ qua nếu đã mở khóa
+    }
   }
 
   function ensureWebAudio() {
@@ -442,9 +481,9 @@
   function detachUnlockListeners() {
     if (!unlockListenersAttached) return;
     unlockListenersAttached = false;
-    document.removeEventListener("pointerdown", handleFirstInteraction, true);
+    document.removeEventListener("click", handleFirstInteraction, true);
+    document.removeEventListener("touchend", handleFirstInteraction, true);
     document.removeEventListener("keydown", handleFirstInteraction, true);
-    document.removeEventListener("touchstart", handleFirstInteraction, true);
   }
 
   function handleFirstInteraction(e) {
@@ -452,34 +491,44 @@
     if (e.target && typeof e.target.closest === "function" && e.target.closest(`#${DOCK_ID}`)) {
       return;
     }
-    detachUnlockListeners();
-    if (!isMounted || readMutedPreference()) return;
-    startPlayback();
+    if (!isMounted || readMutedPreference()) {
+      detachUnlockListeners();
+      return;
+    }
+    startPlayback(true);
   }
 
   function attachUnlockListeners() {
     if (unlockListenersAttached) return;
     unlockListenersAttached = true;
-    document.addEventListener("pointerdown", handleFirstInteraction, true);
+    document.addEventListener("click", handleFirstInteraction, true);
+    document.addEventListener("touchend", handleFirstInteraction, true);
     document.addEventListener("keydown", handleFirstInteraction, true);
-    document.addEventListener("touchstart", handleFirstInteraction, true);
   }
 
-  function fallbackToSynthAndStart() {
+  function fallbackToSynthAndStart(fromUserGesture) {
     usingCustomAudio = false;
     if (audioElement) {
       audioElement.pause();
       audioElement = null;
     }
-    startSynthPlayback();
+    startSynthPlayback(fromUserGesture);
   }
 
-  function startSynthPlayback() {
+  function startSynthPlayback(fromUserGesture) {
+    if (fromUserGesture) {
+      unlockIosMediaChannel();
+    }
+
     const ctx = ensureWebAudio();
     if (!ctx) {
       playbackState = "paused";
       renderDock();
       return;
+    }
+
+    if (fromUserGesture) {
+      unlockWebAudioBuffer(ctx);
     }
 
     const onResumed = () => {
@@ -497,31 +546,39 @@
       return;
     }
 
-    ctx.resume()
-      .then(() => {
-        if (ctx.state === "running") {
-          onResumed();
-        } else {
+    // Gắn sẵn listener mở khóa NGAY LẬP TỨC (vì trên iOS/Android, ctx.resume() ngoài user gesture có thể treo mãi không resolve/reject)
+    playbackState = "waiting";
+    attachUnlockListeners();
+    renderDock();
+
+    const resumePromise = ctx.resume();
+    if (resumePromise && typeof resumePromise.then === "function") {
+      resumePromise
+        .then(() => {
+          if (ctx.state === "running") {
+            onResumed();
+          }
+        })
+        .catch(() => {
           playbackState = "waiting";
           attachUnlockListeners();
           renderDock();
-        }
-      })
-      .catch(() => {
-        playbackState = "waiting";
-        attachUnlockListeners();
-        renderDock();
-      });
+        });
+    }
   }
 
-  function startCustomAudioPlayback() {
+  function startCustomAudioPlayback(fromUserGesture) {
+    if (fromUserGesture) {
+      unlockIosMediaChannel();
+    }
     if (!audioElement) {
       audioElement = new Audio(activeConfig.audioUrl);
+      audioElement.setAttribute("playsinline", "");
       audioElement.loop = true;
       audioElement.volume = getTargetVolume();
       audioElement.addEventListener("error", () => {
         if (isMounted && usingCustomAudio) {
-          fallbackToSynthAndStart();
+          fallbackToSynthAndStart(fromUserGesture);
         }
       });
     } else {
@@ -548,14 +605,14 @@
     }
   }
 
-  function startPlayback() {
+  function startPlayback(fromUserGesture = false) {
     writeMutedPreference(false);
     if (activeConfig.audioUrl && String(activeConfig.audioUrl).trim().length > 0) {
       usingCustomAudio = true;
-      startCustomAudioPlayback();
+      startCustomAudioPlayback(fromUserGesture);
     } else {
       usingCustomAudio = false;
-      startSynthPlayback();
+      startSynthPlayback(fromUserGesture);
     }
   }
 
@@ -585,7 +642,7 @@
     if (playbackState === "playing") {
       pausePlayback(true);
     } else {
-      startPlayback();
+      startPlayback(true);
     }
   }
 
@@ -597,7 +654,7 @@
       nextNoteTime = audioCtx.currentTime + 0.08;
     }
     if (playbackState !== "playing") {
-      startPlayback();
+      startPlayback(true);
     } else {
       renderDock();
     }
