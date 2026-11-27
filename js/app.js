@@ -91,14 +91,37 @@ document.addEventListener("DOMContentLoaded", () => {
     if (mobileMenuBtn) {
       mobileMenuBtn.setAttribute("aria-expanded", String(isOpen));
     }
+    if (isOpen) {
+      refreshIcons();
+    }
   };
 
   if (mobileMenuBtn) {
-    mobileMenuBtn.addEventListener("click", () => toggleMobileMenu());
+    mobileMenuBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      toggleMobileMenu();
+    });
   }
   if (mobileMenuCloseBtn) {
-    mobileMenuCloseBtn.addEventListener("click", () => toggleMobileMenu(false));
+    mobileMenuCloseBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      toggleMobileMenu(false);
+    });
   }
+  if (mobileMenuDrawer) {
+    mobileMenuDrawer.addEventListener("click", (e) => {
+      if (e.target === mobileMenuDrawer) {
+        toggleMobileMenu(false);
+      }
+    });
+  }
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && mobileMenuDrawer && !mobileMenuDrawer.classList.contains("hidden")) {
+      toggleMobileMenu(false);
+    }
+  });
   mobileNavLinks.forEach((link) => {
     link.addEventListener("click", () => toggleMobileMenu(false));
   });

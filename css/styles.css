@@ -162,7 +162,7 @@ header nav .desktop-nav-link {
   font-size: var(--fs-nav-desktop);
 }
 
-#mobile-menu a {
+#mobile-menu-drawer a {
   font-size: var(--fs-nav-mobile);
 }
 

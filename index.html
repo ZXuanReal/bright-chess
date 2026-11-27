@@ -44,7 +44,7 @@
   </script>
 
   <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="css/styles.css?v=4" />
+  <link rel="stylesheet" href="css/styles.css?v=5" />
   <link rel="stylesheet" href="css/seasonal-theme.css?v=7" />
 
   <!-- Lucide Icons -->
@@ -131,93 +131,97 @@
           <button
             id="mobile-menu-btn"
             type="button"
-            class="w-10 h-10 rounded-xl bg-[#E5C158] text-[#1F3B25] font-bold flex items-center justify-center shadow-sm"
+            class="w-10 h-10 rounded-xl bg-[#E5C158] text-[#1F3B25] font-bold flex items-center justify-center shadow-sm cursor-pointer touch-manipulation"
             aria-expanded="false"
+            aria-controls="mobile-menu-drawer"
             aria-label="Mở menu điều hướng"
           >
-            <i data-lucide="menu" class="w-6 h-6"></i>
+            <i data-lucide="menu" class="w-6 h-6 pointer-events-none"></i>
           </button>
         </div>
 
       </div>
     </div>
+  </header>
 
-    <!-- Menu Hamburger Drawer trên Điện thoại -->
-    <div
-      id="mobile-menu-drawer"
-      class="hidden fixed inset-0 z-50 bg-[#1B3520]/98 backdrop-blur-lg lg:hidden overflow-y-auto"
-    >
-      <div class="max-w-md mx-auto px-6 py-6 flex flex-col min-h-screen justify-between">
-        <div>
-          <div class="flex items-center justify-between pb-6 border-b border-white/12">
-            <img src="assets/LOGO.png" alt="Logo Bright Chess" class="h-11 w-auto object-contain" />
-            <button
-              id="mobile-menu-close"
-              type="button"
-              class="p-2.5 rounded-xl bg-white/10 text-[#F8F7F2] hover:text-[#E5C158]"
-              aria-label="Đóng menu"
-            >
-              <i data-lucide="x" class="w-6 h-6"></i>
-            </button>
-          </div>
-
-          <nav class="mt-6 flex flex-col space-y-2" aria-label="Menu di động">
-            <a href="#trang-chu" class="mobile-nav-link px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-[#F8F7F2] font-semibold text-base flex items-center justify-between">
-              <span>Trang chủ</span>
-              <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
-            </a>
-            <a href="#ve-chung-toi" class="mobile-nav-link px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-[#F8F7F2] font-semibold text-base flex items-center justify-between">
-              <span>Về chúng tôi &amp; Cơ sở vật chất</span>
-              <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
-            </a>
-            <a href="#khoa-hoc" class="mobile-nav-link px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-[#F8F7F2] font-semibold text-base flex items-center justify-between">
-              <span>Khóa học &amp; Lộ trình theo LEVEL</span>
-              <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
-            </a>
-            <a href="#huan-luyen-vien" class="mobile-nav-link px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-[#F8F7F2] font-semibold text-base flex items-center justify-between">
-              <span>Đội ngũ huấn luyện viên</span>
-              <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
-            </a>
-            <a href="#bang-xep-hang" data-nav-leaderboard class="hidden mobile-nav-link px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-[#F8F7F2] font-semibold text-base items-center justify-between">
-              <span>Bảng xếp hạng &amp; Sự kiện</span>
-              <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
-            </a>
-            <a href="#lien-he" class="mobile-nav-link px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-[#F8F7F2] font-semibold text-base flex items-center justify-between">
-              <span>Liên hệ &amp; Bản đồ chỉ đường</span>
-              <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
-            </a>
-          </nav>
+  <!-- Menu Hamburger Drawer trên Điện thoại (Đặt ngoài <header> để không bị backdrop-blur kẹt position:fixed trên iOS Safari) -->
+  <div
+    id="mobile-menu-drawer"
+    class="hidden fixed inset-0 z-[60] w-full h-[100dvh] bg-[#1B3520]/[0.98] backdrop-blur-lg lg:hidden overflow-y-auto"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Menu điều hướng di động"
+  >
+    <div class="max-w-md mx-auto px-6 py-6 flex flex-col min-h-[100dvh] justify-between">
+      <div>
+        <div class="flex items-center justify-between pb-6 border-b border-white/12">
+          <img src="assets/LOGO.png" alt="Logo Bright Chess" class="h-11 w-auto object-contain" />
+          <button
+            id="mobile-menu-close"
+            type="button"
+            class="p-2.5 rounded-xl bg-white/10 text-[#F8F7F2] hover:text-[#E5C158] cursor-pointer touch-manipulation"
+            aria-label="Đóng menu"
+          >
+            <i data-lucide="x" class="w-6 h-6 pointer-events-none"></i>
+          </button>
         </div>
 
-        <div class="pt-6 border-t border-white/12 space-y-3">
-          <a
-            href="#dang-ky"
-            class="mobile-nav-link w-full py-3.5 px-5 rounded-xl bg-[#E5C158] text-[#1F3B25] font-bold text-center block shadow-md"
-          >
-            🎁 Đăng ký học thử miễn phí (01 buổi)
+        <nav class="mt-6 flex flex-col space-y-2.5" aria-label="Menu di động">
+          <a href="#trang-chu" class="mobile-nav-link px-4 py-3.5 rounded-xl bg-white/8 hover:bg-white/15 text-[#F8F7F2] font-semibold text-base flex items-center justify-between">
+            <span>Trang chủ</span>
+            <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
           </a>
-          <div class="grid grid-cols-2 gap-3">
-            <a
-              href="tel:0352562044"
-              class="py-3 px-4 rounded-xl bg-[#B84230] text-[#F8F7F2] font-bold text-sm text-center flex items-center justify-center gap-2"
-            >
-              <i data-lucide="phone-call" class="w-4 h-4"></i>
-              <span>035 256 2044</span>
-            </a>
-            <a
-              href="https://zalo.me/0352562044"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="py-3 px-4 rounded-xl bg-white/12 text-[#F8F7F2] font-bold text-sm text-center flex items-center justify-center gap-2"
-            >
-              <i data-lucide="message-circle" class="w-4 h-4 text-[#E5C158]"></i>
-              <span>Chat Zalo</span>
-            </a>
-          </div>
+          <a href="#ve-chung-toi" class="mobile-nav-link px-4 py-3.5 rounded-xl bg-white/8 hover:bg-white/15 text-[#F8F7F2] font-semibold text-base flex items-center justify-between">
+            <span>Về chúng tôi &amp; Cơ sở vật chất</span>
+            <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
+          </a>
+          <a href="#khoa-hoc" class="mobile-nav-link px-4 py-3.5 rounded-xl bg-white/8 hover:bg-white/15 text-[#F8F7F2] font-semibold text-base flex items-center justify-between">
+            <span>Khóa học &amp; Lộ trình theo LEVEL</span>
+            <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
+          </a>
+          <a href="#huan-luyen-vien" class="mobile-nav-link px-4 py-3.5 rounded-xl bg-white/8 hover:bg-white/15 text-[#F8F7F2] font-semibold text-base flex items-center justify-between">
+            <span>Đội ngũ huấn luyện viên</span>
+            <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
+          </a>
+          <a href="#bang-xep-hang" data-nav-leaderboard class="hidden mobile-nav-link px-4 py-3.5 rounded-xl bg-white/8 hover:bg-white/15 text-[#F8F7F2] font-semibold text-base items-center justify-between">
+            <span>Bảng xếp hạng &amp; Sự kiện</span>
+            <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
+          </a>
+          <a href="#lien-he" class="mobile-nav-link px-4 py-3.5 rounded-xl bg-white/8 hover:bg-white/15 text-[#F8F7F2] font-semibold text-base flex items-center justify-between">
+            <span>Liên hệ &amp; Bản đồ chỉ đường</span>
+            <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-6 border-t border-white/12 space-y-3">
+        <a
+          href="#dang-ky"
+          class="mobile-nav-link w-full py-3.5 px-5 rounded-xl bg-[#E5C158] text-[#1F3B25] font-bold text-center block shadow-md"
+        >
+          🎁 Đăng ký học thử miễn phí (01 buổi)
+        </a>
+        <div class="grid grid-cols-2 gap-3">
+          <a
+            href="tel:0352562044"
+            class="py-3 px-4 rounded-xl bg-[#B84230] text-[#F8F7F2] font-bold text-sm text-center flex items-center justify-center gap-2"
+          >
+            <i data-lucide="phone-call" class="w-4 h-4"></i>
+            <span>035 256 2044</span>
+          </a>
+          <a
+            href="https://zalo.me/0352562044"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="py-3 px-4 rounded-xl bg-white/12 text-[#F8F7F2] font-bold text-sm text-center flex items-center justify-center gap-2"
+          >
+            <i data-lucide="message-circle" class="w-4 h-4 text-[#E5C158]"></i>
+            <span>Chat Zalo</span>
+          </a>
         </div>
       </div>
     </div>
-  </header>
+  </div>
 
   <main>
     <!-- ======================================================================
@@ -1847,7 +1851,7 @@
 
   <!-- Scripts -->
   <script src="js/data.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/app.js?v=2"></script>
   <script src="js/christmas/wish-service.js"></script>
   <script src="js/christmas/snow-effect.js"></script>
   <script src="js/christmas/santa-claus.js"></script>
