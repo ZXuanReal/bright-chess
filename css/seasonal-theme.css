@@ -1,0 +1,644 @@
+/* ==========================================================================
+   BRIGHT CHESS - SEASONAL THEME SYSTEM (CHRISTMAS & FUTURE SEASONS)
+   Kiến trúc tách biệt hoàn toàn: không ảnh hưởng layout, routing hay form
+   ========================================================================== */
+
+/* 1. Lớp tuyết rơi toàn website (liên tục khi chuyển trang, không chặn thao tác) */
+.seasonal-snow-layer {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 45;
+  overflow: hidden;
+}
+
+.seasonal-snowflake {
+  position: absolute;
+  top: -24px;
+  color: #ffffff;
+  user-select: none;
+  pointer-events: none;
+  will-change: transform;
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.45);
+  animation-name: seasonalSnowFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes seasonalSnowFall {
+  0% {
+    transform: translate3d(0, -24px, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate3d(var(--snow-sway, 16px), 26vh, 0) rotate(90deg);
+  }
+  50% {
+    transform: translate3d(calc(var(--snow-sway, 16px) * -0.6), 52vh, 0) rotate(180deg);
+  }
+  75% {
+    transform: translate3d(var(--snow-sway, 16px), 78vh, 0) rotate(270deg);
+  }
+  100% {
+    transform: translate3d(0, 108vh, 0) rotate(360deg);
+  }
+}
+
+/* 2. Nền rừng thông mờ & đồi tuyết cuối Hero (#trang-chu) */
+[data-seasonal-theme="christmas"] #trang-chu {
+  padding-top: 1.75rem;
+  padding-bottom: 2.5rem;
+}
+
+@media (min-width: 1024px) {
+  [data-seasonal-theme="christmas"] #trang-chu {
+    min-height: calc(100vh - 65px);
+    padding-top: 1.25rem;
+    padding-bottom: 2.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  [data-seasonal-theme="christmas"] #trang-chu .space-y-6 {
+    row-gap: 0.75rem;
+  }
+
+  [data-seasonal-theme="christmas"] #trang-chu .space-y-6 > * + * {
+    margin-top: 0.75rem;
+  }
+
+  [data-seasonal-theme="christmas"] #trang-chu .grid.grid-cols-1.sm\:grid-cols-2.lg\:grid-cols-4 {
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+    gap: 0.85rem;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* Tăng độ rõ & độ tương phản cho 4 thẻ thông tin trên nền đồi tuyết trắng */
+[data-seasonal-theme="christmas"] #trang-chu .grid > a {
+  background: linear-gradient(160deg, #3A5E40 0%, #2F4F35 100%) !important;
+  border-color: rgba(255, 255, 255, 0.35) !important;
+  box-shadow: 0 10px 24px rgba(14, 30, 18, 0.22) !important;
+}
+
+[data-seasonal-theme="christmas"] #trang-chu .grid > a:hover {
+  background: linear-gradient(160deg, #406747 0%, #35593C 100%) !important;
+  border-color: rgba(229, 193, 88, 0.65) !important;
+}
+
+@media (min-width: 1280px) {
+  [data-seasonal-theme="christmas"] #trang-chu .grid.grid-cols-1.sm\:grid-cols-2.lg\:grid-cols-4 {
+    max-width: 730px;
+  }
+}
+
+@media (min-width: 1440px) {
+  [data-seasonal-theme="christmas"] #trang-chu .grid.grid-cols-1.sm\:grid-cols-2.lg\:grid-cols-4 {
+    max-width: 800px;
+  }
+}
+
+@media (min-width: 1600px) {
+  [data-seasonal-theme="christmas"] #trang-chu .grid.grid-cols-1.sm\:grid-cols-2.lg\:grid-cols-4 {
+    max-width: 900px;
+  }
+}
+
+.seasonal-hero-backdrop {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.seasonal-forest-silhouette {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: clamp(260px, 46vh, 410px);
+  object-fit: cover;
+}
+
+/* 3. Ông già Noel (to hơn) đứng cạnh Người tuyết & Hộp quà bên trái Hero */
+.seasonal-left-snowman {
+  position: absolute;
+  left: 8px;
+  bottom: 58px;
+  z-index: 12;
+  pointer-events: none;
+  user-select: none;
+}
+
+.santa-stage-figure {
+  width: 158px;
+  animation: santaGentleBob 4.2s ease-in-out infinite;
+  z-index: 2;
+}
+
+.santa-aura {
+  position: absolute;
+  inset: 12% 10%;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(229, 193, 88, 0.28) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.santa-waving-arm {
+  transform-box: fill-box;
+  transform-origin: 80% 80%;
+  animation: santaHandWave 2.6s ease-in-out infinite;
+}
+
+.santa-eyes {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: santaEyeBlink 4.8s ease-in-out infinite;
+}
+
+@keyframes santaHandWave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-16deg);
+  }
+  50% {
+    transform: rotate(8deg);
+  }
+  75% {
+    transform: rotate(-12deg);
+  }
+}
+
+@keyframes santaEyeBlink {
+  0%, 92%, 100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.12);
+  }
+}
+
+.snowman-stage-figure {
+  width: 118px;
+  animation: santaGentleBob 4.8s ease-in-out infinite;
+  z-index: 1;
+}
+
+.left-gifts-cluster {
+  position: absolute;
+  left: 80px;
+  bottom: -6px;
+  width: 92px;
+  height: auto;
+  z-index: 4;
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.28));
+}
+
+@media (min-width: 1280px) {
+  .seasonal-left-snowman {
+    left: 12px;
+    bottom: 62px;
+  }
+  .santa-stage-figure {
+    width: 178px;
+  }
+  .snowman-stage-figure {
+    width: 130px;
+  }
+  .left-gifts-cluster {
+    left: 90px;
+    width: 104px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .seasonal-left-snowman {
+    left: 16px;
+    bottom: 68px;
+  }
+  .santa-stage-figure {
+    width: 204px;
+  }
+  .snowman-stage-figure {
+    width: 148px;
+  }
+  .left-gifts-cluster {
+    left: 102px;
+    width: 118px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .seasonal-left-snowman {
+    display: none;
+  }
+}
+
+/* 4. Cây thông Noel & Hộp quà đứng trên đồi tuyết bên phải Hero */
+.seasonal-right-tree {
+  position: absolute;
+  right: 56px;
+  bottom: 50px;
+  z-index: 15;
+  pointer-events: auto;
+  user-select: none;
+}
+
+.christmas-tree-canvas {
+  position: relative;
+  width: 215px;
+  cursor: pointer;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.christmas-tree-canvas:hover {
+  transform: translateY(-4px) scale(1.015);
+}
+
+@media (min-width: 1280px) {
+  .seasonal-right-tree {
+    right: 58px;
+    bottom: 54px;
+  }
+  .christmas-tree-canvas {
+    width: 248px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .seasonal-right-tree {
+    right: 64px;
+    bottom: 60px;
+  }
+  .christmas-tree-canvas {
+    width: 286px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .seasonal-right-tree {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    margin: 24px auto 0;
+    display: flex;
+    justify-content: center;
+  }
+  .christmas-tree-canvas {
+    width: 290px;
+  }
+}
+
+/* Mũ Noel nhỏ gắn trên chữ T của tiêu đề THINK BRIGHTER */
+.santa-hat-on-t {
+  position: relative;
+  display: inline-block;
+}
+
+.santa-hat-badge {
+  position: absolute;
+  top: -0.52em;
+  left: -0.34em;
+  width: 0.72em;
+  height: 0.72em;
+  pointer-events: none;
+  transform: rotate(-16deg);
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.28));
+}
+
+@keyframes santaGentleBob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes treeLightTwinkle {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.4;
+    transform: scale(0.86);
+  }
+}
+
+@keyframes treeStarPulse {
+  0%, 100% {
+    filter: drop-shadow(0 0 8px rgba(255, 224, 120, 0.9));
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 18px rgba(255, 240, 175, 1));
+    transform: scale(1.07);
+  }
+}
+
+.tree-light {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: treeLightTwinkle 2.2s ease-in-out infinite;
+}
+
+.tree-light-delay-1 {
+  animation-delay: 0.55s;
+}
+
+.tree-light-delay-2 {
+  animation-delay: 1.1s;
+}
+
+.tree-light-delay-3 {
+  animation-delay: 1.65s;
+}
+
+.tree-star {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: treeStarPulse 2.6s ease-in-out infinite;
+}
+
+/* 5. Quả châu lời chúc tương tác (WishOrnament) */
+.wish-ornament-btn {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  background: transparent;
+  border: none;
+  padding: 2px;
+  cursor: pointer;
+  z-index: 18;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.wish-ornament-btn:hover,
+.wish-ornament-btn:focus-visible {
+  transform: translate(-50%, -50%) scale(1.26);
+  z-index: 25;
+}
+
+.wish-ornament-cap {
+  width: 6px;
+  height: 4px;
+  border-radius: 2px 2px 0 0;
+  background: linear-gradient(90deg, #B98E24, #FFF0A8, #B98E24);
+  display: block;
+}
+
+.wish-ornament-ball {
+  position: relative;
+  width: 17px;
+  height: 17px;
+  border-radius: 9999px;
+  display: block;
+}
+
+@media (min-width: 1024px) {
+  .wish-ornament-ball {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.wish-ornament-shine {
+  position: absolute;
+  top: 3px;
+  left: 4px;
+  width: 5px;
+  height: 4px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.85);
+  transform: rotate(-25deg);
+}
+
+@keyframes ornamentFlyIn {
+  0% {
+    opacity: 0;
+    transform: translate(-180px, 120px) scale(0.35);
+  }
+  65% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.38);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+.wish-ornament-btn.is-flying-in {
+  animation: ornamentFlyIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* 6. Popover hiển thị lời chúc khi nhấn quả châu */
+.wish-popover-slot {
+  position: absolute;
+  right: 0;
+  bottom: 102%;
+  width: min(290px, 84vw);
+  z-index: 35;
+  animation: popoverFadeIn 0.2s ease-out;
+}
+
+@media (max-width: 1023px) {
+  .wish-popover-slot {
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+.wish-popover-card {
+  background: linear-gradient(155deg, #24452B 0%, #172E1C 100%);
+  border: 1.5px solid rgba(229, 193, 88, 0.65);
+  border-radius: 16px;
+  padding: 14px 16px;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.42);
+  text-align: left;
+}
+
+@keyframes popoverFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 7. Bộ điều khiển nhạc nền Giáng Sinh (góc trái dưới) */
+.seasonal-music-dock {
+  position: fixed;
+  left: 14px;
+  bottom: 14px;
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 9px;
+  border-radius: 9999px;
+  background: rgba(27, 53, 32, 0.92);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(229, 193, 88, 0.42);
+  color: #F8F7F2;
+  box-shadow: 0 10px 26px rgba(10, 24, 14, 0.34);
+  transition: transform 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+}
+
+.seasonal-music-dock:hover {
+  border-color: rgba(229, 193, 88, 0.78);
+}
+
+.seasonal-music-dock.is-waiting {
+  animation: musicDockPulse 2.4s ease-in-out infinite;
+}
+
+.seasonal-music-dock.is-muted {
+  opacity: 0.85;
+}
+
+.seasonal-music-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  padding: 2px 4px;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.seasonal-music-next {
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  color: #E5C158;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.seasonal-music-next:hover {
+  background: rgba(229, 193, 88, 0.22);
+  transform: scale(1.06);
+}
+
+.music-note-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: rgba(229, 193, 88, 0.18);
+  color: #E5C158;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.music-dock-label {
+  max-width: 170px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.music-eq-bars {
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: rgba(229, 193, 88, 0.18);
+  display: inline-flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 2.5px;
+  padding: 6px 4px;
+  flex-shrink: 0;
+}
+
+.music-eq-bar {
+  width: 2.5px;
+  height: 10px;
+  border-radius: 2px;
+  background: #E5C158;
+  transform-origin: bottom;
+  animation: musicEqBounce 0.9s ease-in-out infinite;
+}
+
+.music-eq-bar:nth-child(2) {
+  animation-delay: 0.22s;
+}
+
+.music-eq-bar:nth-child(3) {
+  animation-delay: 0.44s;
+}
+
+@keyframes musicEqBounce {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes musicDockPulse {
+  0%, 100% {
+    box-shadow: 0 10px 26px rgba(10, 24, 14, 0.34), 0 0 0 0 rgba(229, 193, 88, 0.35);
+  }
+  50% {
+    box-shadow: 0 10px 26px rgba(10, 24, 14, 0.34), 0 0 0 6px rgba(229, 193, 88, 0);
+  }
+}
+
+@media (max-width: 639px) {
+  .seasonal-music-dock {
+    left: 12px;
+    bottom: 20px;
+    padding: 5px 8px;
+  }
+  .music-dock-label {
+    max-width: 112px;
+    font-size: 12px;
+  }
+}
+
+/* Tôn trọng thiết lập giảm chuyển động của người dùng */
+@media (prefers-reduced-motion: reduce) {
+  .seasonal-snowflake {
+    animation: none !important;
+    display: none !important;
+  }
+  .snowman-stage-figure,
+  .tree-light,
+  .tree-star,
+  .wish-ornament-btn.is-flying-in,
+  .music-eq-bar,
+  .seasonal-music-dock.is-waiting {
+    animation: none !important;
+  }
+}

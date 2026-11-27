@@ -1,0 +1,36 @@
+{
+  "wishes": [
+    {
+      "id": "wish_1794549293828_0rr6j",
+      "senderName": "",
+      "message": "Chúc Trung tâm Cờ vua Bright Chess một mùa Giáng Sinh ấm áp và ngày càng nhiều học viên tài năng!",
+      "color": "gold",
+      "approved": true,
+      "createdAt": "2026-11-13T05:54:53.828Z"
+    },
+    {
+      "id": "wish_1794549805835_1ypiv",
+      "senderName": "Thầy Vĩ",
+      "message": "Chúc các bạn nhỏ Bright Chess Giáng Sinh an lành, vui vẻ và tự tin chinh phục những nước cờ hay!",
+      "color": "green",
+      "approved": true,
+      "createdAt": "2026-11-13T06:03:25.835Z"
+    },
+    {
+      "id": "wish_1794591690114_h6b8z",
+      "senderName": "bé Vĩ",
+      "message": "Dạ bé Vĩ chúc trung tâm giáng sinh an lành ạ☃️❄️",
+      "color": "white",
+      "approved": true,
+      "createdAt": "2026-11-13T17:41:30.114Z"
+    },
+    {
+      "id": "wish_1795227128729_4wymq",
+      "senderName": "Cherry",
+      "message": "Chúc chị Sugar giáng sinh vui vẻ",
+      "color": "gold",
+      "approved": true,
+      "createdAt": "2026-11-21T02:12:08.729Z"
+    }
+  ]
+}

@@ -1,0 +1,1861 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trung tâm Cờ vua Bright Chess | THINK BRIGHTER, MOVE BETTER – MỘT NƯỚC CỜ, VẠN TƯ DUY</title>
+  <meta name="description" content="Trung tâm Cờ vua Bright Chess dành cho trẻ từ 4 tuổi trở lên tại TP. Hồ Chí Minh và trực tuyến. Lộ trình đào tạo bài bản theo từng LEVEL, rèn luyện tư duy logic, khả năng tập trung, tính kiên nhẫn và bản lĩnh đưa ra quyết định. Đăng ký học thử 01 buổi 90 phút và kiểm tra trình độ đầu vào miễn phí!" />
+  <meta name="keywords" content="Bright Chess, Trung tâm Cờ vua Bright Chess, học cờ vua cho trẻ TPHCM, cờ vua trẻ em Phường An Lạc, học cờ vua trực tuyến, Think Brighter Move Better" />
+  <link rel="icon" type="image/png" href="assets/LOGO.png" />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Montserrat (Heading) & Be Vietnam Pro (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@700;800;900&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN Configuration -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              green: '#24452B',
+              darkGreen: '#18221B',
+              charcoal: '#141D17',
+              gold: '#E5C158',
+              orange: '#D95D43',
+              red: '#B84230',
+              lime: '#68B678',
+              emerald: '#3D7A49',
+              ivory: '#FAF9F5',
+              softGray: '#F3F1EA'
+            }
+          },
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', '"Montserrat"', 'sans-serif'],
+            body: ['"Be Vietnam Pro"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css?v=4" />
+  <link rel="stylesheet" href="css/seasonal-theme.css?v=7" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-[#FAF9F5] dark:bg-[#18221B] text-[#34463B] dark:text-[#E3EAE4] antialiased selection:bg-[#E5C158]/40 selection:text-[#1F3B25]">
+
+  <!-- ========================================================================
+       A. HEADER (THANH ĐIỀU HƯỚNG CỐ ĐỊNH - STICKY NAVBAR)
+       Thiết kế tinh gọn, ngay ngắn: Logo chính thức (Trái) -> Menu (Giữa) -> Dark Mode & CTA (Phải)
+       ======================================================================== -->
+  <header class="sticky top-0 z-50 bg-[#24452B]/95 backdrop-blur-md text-[#F8F7F2] border-b border-white/10 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
+
+        <!-- Bên trái: Logo chính thức BRIGHT CHESS (assets/LOGO.png) -->
+        <a href="#trang-chu" class="flex items-center group shrink-0" aria-label="Trang chủ Trung tâm Cờ vua Bright Chess">
+          <img
+            src="assets/LOGO.png"
+            alt="Logo Trung tâm Cờ vua Bright Chess"
+            class="h-11 sm:h-12 w-auto object-contain drop-shadow-sm transition-transform duration-300 group-hover:scale-[1.03]"
+          />
+        </a>
+
+        <!-- Ở giữa: Menu điều hướng chính (Đã tạm ẩn Bảng xếp hạng & Tin tức theo cấu hình) -->
+        <nav class="hidden lg:flex items-center justify-center gap-6 xl:gap-8 text-sm font-medium text-[#E3EAE4] whitespace-nowrap" aria-label="Điều hướng chính">
+          <a href="#trang-chu" class="desktop-nav-link relative py-1.5 hover:text-[#E5C158] transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:bg-[#E5C158] after:scale-x-100 after:transition-transform">
+            Trang chủ
+          </a>
+          <a href="#ve-chung-toi" class="desktop-nav-link relative py-1.5 hover:text-[#E5C158] transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:bg-[#E5C158] after:scale-x-0 hover:after:scale-x-100 after:transition-transform">
+            Về chúng tôi
+          </a>
+          <a href="#khoa-hoc" class="desktop-nav-link relative py-1.5 hover:text-[#E5C158] transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:bg-[#E5C158] after:scale-x-0 hover:after:scale-x-100 after:transition-transform">
+            Khóa học &amp; Lộ trình
+          </a>
+          <a href="#huan-luyen-vien" class="desktop-nav-link relative py-1.5 hover:text-[#E5C158] transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:bg-[#E5C158] after:scale-x-0 hover:after:scale-x-100 after:transition-transform">
+            Huấn luyện viên
+          </a>
+          <a href="#bang-xep-hang" data-nav-leaderboard class="hidden desktop-nav-link relative py-1.5 hover:text-[#E5C158] transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:bg-[#E5C158] after:scale-x-0 hover:after:scale-x-100 after:transition-transform">
+            Bảng xếp hạng
+          </a>
+          <a href="#lien-he" class="desktop-nav-link relative py-1.5 hover:text-[#E5C158] transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:bg-[#E5C158] after:scale-x-0 hover:after:scale-x-100 after:transition-transform">
+            Liên hệ
+          </a>
+        </nav>
+
+        <!-- Bên phải: Tinh gọn gồm Nút Dark Mode + Nút CTA Vàng Ấm (#E5C158) -->
+        <div class="hidden lg:flex items-center gap-3 shrink-0">
+          <!-- Nút Bật/Tắt Dark Mode -->
+          <button
+            type="button"
+            data-theme-toggle
+            class="w-10 h-10 rounded-xl bg-white/8 hover:bg-white/15 text-[#E5C158] border border-white/12 flex items-center justify-center transition cursor-pointer"
+            title="Chuyển đổi chế độ sáng / tối"
+            aria-label="Chuyển đổi chế độ sáng / tối"
+          >
+            <i data-lucide="sun" class="w-4 h-4 icon-sun hidden"></i>
+            <i data-lucide="moon" class="w-4 h-4 icon-moon"></i>
+          </button>
+
+          <!-- Nút CTA Màu Vàng Kim Dịu (#E5C158 - chữ #1F3B25 đậm rõ) -->
+          <a
+            href="#dang-ky"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#E5C158] hover:bg-[#EDD074] text-[#1F3B25] font-bold text-sm whitespace-nowrap shadow-sm transition transform hover:-translate-y-0.5"
+          >
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            <span>Đăng ký học thử</span>
+          </a>
+        </div>
+
+        <!-- Nút điều khiển trên Mobile / Tablet (Gọn gàng: Dark Mode + Menu) -->
+        <div class="flex lg:hidden items-center gap-2.5">
+          <button
+            type="button"
+            data-theme-toggle
+            class="w-10 h-10 rounded-xl bg-white/8 text-[#E5C158] border border-white/12 flex items-center justify-center"
+            aria-label="Chuyển đổi chế độ sáng / tối"
+          >
+            <i data-lucide="sun" class="w-5 h-5 icon-sun hidden"></i>
+            <i data-lucide="moon" class="w-5 h-5 icon-moon"></i>
+          </button>
+
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="w-10 h-10 rounded-xl bg-[#E5C158] text-[#1F3B25] font-bold flex items-center justify-center shadow-sm"
+            aria-expanded="false"
+            aria-label="Mở menu điều hướng"
+          >
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Menu Hamburger Drawer trên Điện thoại -->
+    <div
+      id="mobile-menu-drawer"
+      class="hidden fixed inset-0 z-50 bg-[#1B3520]/98 backdrop-blur-lg lg:hidden overflow-y-auto"
+    >
+      <div class="max-w-md mx-auto px-6 py-6 flex flex-col min-h-screen justify-between">
+        <div>
+          <div class="flex items-center justify-between pb-6 border-b border-white/12">
+            <img src="assets/LOGO.png" alt="Logo Bright Chess" class="h-11 w-auto object-contain" />
+            <button
+              id="mobile-menu-close"
+              type="button"
+              class="p-2.5 rounded-xl bg-white/10 text-[#F8F7F2] hover:text-[#E5C158]"
+              aria-label="Đóng menu"
+            >
+              <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+          </div>
+
+          <nav class="mt-6 flex flex-col space-y-2" aria-label="Menu di động">
+            <a href="#trang-chu" class="mobile-nav-link px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-[#F8F7F2] font-semibold text-base flex items-center justify-between">
+              <span>Trang chủ</span>
+              <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
+            </a>
+            <a href="#ve-chung-toi" class="mobile-nav-link px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-[#F8F7F2] font-semibold text-base flex items-center justify-between">
+              <span>Về chúng tôi &amp; Cơ sở vật chất</span>
+              <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
+            </a>
+            <a href="#khoa-hoc" class="mobile-nav-link px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-[#F8F7F2] font-semibold text-base flex items-center justify-between">
+              <span>Khóa học &amp; Lộ trình theo LEVEL</span>
+              <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
+            </a>
+            <a href="#huan-luyen-vien" class="mobile-nav-link px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-[#F8F7F2] font-semibold text-base flex items-center justify-between">
+              <span>Đội ngũ huấn luyện viên</span>
+              <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
+            </a>
+            <a href="#bang-xep-hang" data-nav-leaderboard class="hidden mobile-nav-link px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-[#F8F7F2] font-semibold text-base items-center justify-between">
+              <span>Bảng xếp hạng &amp; Sự kiện</span>
+              <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
+            </a>
+            <a href="#lien-he" class="mobile-nav-link px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-[#F8F7F2] font-semibold text-base flex items-center justify-between">
+              <span>Liên hệ &amp; Bản đồ chỉ đường</span>
+              <i data-lucide="chevron-right" class="w-5 h-5 text-[#E5C158]"></i>
+            </a>
+          </nav>
+        </div>
+
+        <div class="pt-6 border-t border-white/12 space-y-3">
+          <a
+            href="#dang-ky"
+            class="mobile-nav-link w-full py-3.5 px-5 rounded-xl bg-[#E5C158] text-[#1F3B25] font-bold text-center block shadow-md"
+          >
+            🎁 Đăng ký học thử miễn phí (01 buổi)
+          </a>
+          <div class="grid grid-cols-2 gap-3">
+            <a
+              href="tel:0352562044"
+              class="py-3 px-4 rounded-xl bg-[#B84230] text-[#F8F7F2] font-bold text-sm text-center flex items-center justify-center gap-2"
+            >
+              <i data-lucide="phone-call" class="w-4 h-4"></i>
+              <span>035 256 2044</span>
+            </a>
+            <a
+              href="https://zalo.me/0352562044"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="py-3 px-4 rounded-xl bg-white/12 text-[#F8F7F2] font-bold text-sm text-center flex items-center justify-center gap-2"
+            >
+              <i data-lucide="message-circle" class="w-4 h-4 text-[#E5C158]"></i>
+              <span>Chat Zalo</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         B.1 HERO SECTION (MÀN HÌNH ĐẦU TIÊN - Z-PATTERN)
+         Nền xanh rừng trầm #24452B có chiều sâu, họa tiết bàn cờ mờ dịu mắt
+         ====================================================================== -->
+    <section id="trang-chu" data-page-section="home" class="hero-chess-bg text-[#F8F7F2] relative overflow-hidden py-14 sm:py-20 lg:py-24">
+      <!-- Họa tiết bàn cờ 3D mờ tinh tế, ít tương phản -->
+      <div class="chess-grid-3d" aria-hidden="true">
+        <div class="chess-grid-plane"></div>
+      </div>
+
+      <!-- Quân cờ trang trí mờ nhẹ -->
+      <div class="hidden lg:block absolute top-16 left-12 text-6xl text-[#E5C158]/[0.07] select-none pointer-events-none animate-float-slow" aria-hidden="true">♞</div>
+      <div class="hidden lg:block absolute bottom-16 right-14 text-7xl text-white/[0.05] select-none pointer-events-none animate-float-reverse" aria-hidden="true">♚</div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <!-- Nội dung Hero căn giữa chuẩn Z-Pattern, thoáng đãng -->
+        <div class="max-w-4xl mx-auto text-center flex flex-col items-center space-y-6">
+          <!-- Badge độ tuổi tuyển sinh từ 4 tuổi trở lên & hình thức học -->
+          <div class="inline-flex flex-wrap items-center justify-center gap-2.5 px-4 py-2 rounded-full bg-[#E5C158]/95 text-[#1F3B25] font-bold text-xs sm:text-sm shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-[#B84230]"></span>
+            <span>♟️ Dành cho trẻ từ 4 tuổi trở lên | Học trực tiếp &amp; trực tuyến</span>
+          </div>
+
+          <!-- Khẩu hiệu thương hiệu chính (H1): THINK BRIGHTER, MOVE BETTER – MỘT NƯỚC CỜ, VẠN TƯ DUY -->
+          <h1 class="type-h1 font-extrabold font-heading tracking-tight text-[#F8F7F2]">
+            THINK BRIGHTER, MOVE BETTER
+            <span class="hero-sub-slogan text-[#E5C158] block mt-2">
+              MỘT NƯỚC CỜ, VẠN TƯ DUY
+            </span>
+          </h1>
+
+          <!-- Đoạn mô tả ngắn gọn, rõ ràng về định hướng giáo dục -->
+          <p class="text-base sm:text-lg text-[#E3EAE4] leading-relaxed max-w-3xl font-normal">
+            Tại <strong class="text-[#E5C158] font-semibold">Trung tâm Cờ vua Bright Chess</strong>, học viên từ 4 tuổi trở lên không chỉ học cách chơi cờ bài bản mà còn được rèn luyện
+            <strong class="text-[#F8F7F2] font-semibold">tư duy logic, khả năng tập trung, tính kiên nhẫn, kỷ luật</strong>
+            và bản lĩnh đưa ra quyết định trước thử thách.
+          </p>
+
+          <!-- Khối ưu đãi học thử & kiểm tra trình độ đầu vào miễn phí -->
+          <div class="p-4 px-6 rounded-2xl bg-white/[0.07] backdrop-blur-sm border border-[#E5C158]/30 flex flex-col sm:flex-row items-center justify-center gap-3 max-w-2xl">
+            <span class="px-3 py-1.5 rounded-lg bg-[#B84230] text-[#F8F7F2] font-bold text-xs uppercase tracking-wider shrink-0">
+              🎁 Ưu đãi học viên mới
+            </span>
+            <p class="text-xs sm:text-sm text-[#F8F7F2] font-medium">
+              Tặng ngay <strong class="text-[#E5C158]">01 buổi học thử 90 phút miễn phí</strong> &amp; <strong class="text-[#E5C158]">kiểm tra trình độ đầu vào 1-1</strong> cùng huấn luyện viên!
+            </p>
+          </div>
+
+          <!-- 2 Nút CTA Chính: Đăng ký học thử & Tư vấn nhanh qua Zalo -->
+          <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto">
+            <!-- Nút 1 (Đỏ cam ấm #D95D43): Mở trang đăng ký học thử -->
+            <a
+              href="#dang-ky"
+              class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-[#D95D43] hover:bg-[#B84230] text-[#F8F7F2] font-bold text-base shadow-md shadow-black/15 border border-white/15 transition transform hover:-translate-y-0.5"
+            >
+              <i data-lucide="calendar-check-2" class="w-5 h-5 text-[#F3E3B0] shrink-0"></i>
+              <span>Đăng ký học thử &amp; kiểm tra trình độ miễn phí</span>
+            </a>
+
+            <!-- Nút 2 (Viền trắng mềm, nền bán trong suốt): Tư vấn nhanh qua Zalo -->
+            <a
+              href="https://zalo.me/0352562044"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-white/[0.06] hover:bg-white/[0.12] text-[#F8F7F2] border border-white/35 font-semibold text-base transition"
+            >
+              <i data-lucide="message-circle" class="w-5 h-5 text-[#E5C158] shrink-0"></i>
+              <span>Tư vấn nhanh qua Zalo: 035 256 2044</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Khối Điểm nổi bật trên trang chủ (Homepage Highlights - 4 thẻ thông tin cốt lõi dành cho phụ huynh) -->
+        <div class="mt-12 pt-8 border-t border-white/12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-6xl mx-auto">
+          <!-- Điểm nổi bật 1: Độ tuổi học viên -->
+          <a
+            href="#khoa-hoc"
+            class="group p-5 rounded-2xl bg-white/[0.06] hover:bg-white/[0.10] border border-white/12 hover:border-[#E5C158]/50 transition text-left flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="w-9 h-9 rounded-xl bg-[#E5C158]/20 text-[#E5C158] flex items-center justify-center">
+                  <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </span>
+                <span class="text-[11px] font-semibold text-[#E3EAE4]/75">Đối tượng học viên</span>
+              </div>
+              <h2 class="type-h3 font-bold font-heading text-[#E5C158]">
+                Từ 4 tuổi trở lên
+              </h2>
+              <p class="text-xs sm:text-sm text-[#E3EAE4]/90 mt-1 leading-relaxed">
+                Tuyển sinh và xếp lớp phù hợp theo độ tuổi cùng khả năng tiếp thu thực tế của từng học viên.
+              </p>
+            </div>
+            <span class="mt-3 pt-2 border-t border-white/10 text-xs font-semibold text-[#E5C158] inline-flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
+              <span>Tìm lớp phù hợp</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </span>
+          </a>
+
+          <!-- Điểm nổi bật 2: Lộ trình đào tạo theo LEVEL -->
+          <a
+            href="#khoa-hoc"
+            class="group p-5 rounded-2xl bg-white/[0.06] hover:bg-white/[0.10] border border-white/12 hover:border-[#E5C158]/50 transition text-left flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="w-9 h-9 rounded-xl bg-[#8FD19E]/20 text-[#8FD19E] flex items-center justify-center">
+                  <i data-lucide="route" class="w-5 h-5"></i>
+                </span>
+                <span class="text-[11px] font-semibold text-[#E3EAE4]/75">Chương trình học</span>
+              </div>
+              <h2 class="type-h3 font-bold font-heading text-[#F8F7F2]">
+                Lộ trình theo LEVEL
+              </h2>
+              <p class="text-xs sm:text-sm text-[#E3EAE4]/90 mt-1 leading-relaxed">
+                Bao gồm Vỡ lòng, Cơ bản, Trung cấp đến Nâng cao &amp; Thi đấu với chuẩn đầu ra rõ ràng.
+              </p>
+            </div>
+            <span class="mt-3 pt-2 border-t border-white/10 text-xs font-semibold text-[#8FD19E] inline-flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
+              <span>Xem lộ trình LEVEL</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </span>
+          </a>
+
+          <!-- Điểm nổi bật 3: Hình thức & Thời lượng học -->
+          <a
+            href="#khoa-hoc"
+            class="group p-5 rounded-2xl bg-white/[0.06] hover:bg-white/[0.10] border border-white/12 hover:border-[#E5C158]/50 transition text-left flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="w-9 h-9 rounded-xl bg-[#E5C158]/20 text-[#E5C158] flex items-center justify-center">
+                  <i data-lucide="clock" class="w-5 h-5"></i>
+                </span>
+                <span class="text-[11px] font-semibold text-[#E3EAE4]/75">Hình thức &amp; lịch học</span>
+              </div>
+              <h2 class="type-h3 font-bold font-heading text-[#E5C158]">
+                Trực tiếp &amp; Trực tuyến
+              </h2>
+              <p class="text-xs sm:text-sm text-[#E3EAE4]/90 mt-1 leading-relaxed">
+                Thời lượng 90 phút/buổi, 02 buổi/tuần; tổ chức lịch học cuối tuần và các lớp trong tuần theo LEVEL.
+              </p>
+            </div>
+            <span class="mt-3 pt-2 border-t border-white/10 text-xs font-semibold text-[#E5C158] inline-flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
+              <span>Xem khung giờ học</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </span>
+          </a>
+
+          <!-- Điểm nổi bật 4: Đội ngũ huấn luyện viên -->
+          <a
+            href="#huan-luyen-vien"
+            class="group p-5 rounded-2xl bg-white/[0.06] hover:bg-white/[0.10] border border-white/12 hover:border-[#E5C158]/50 transition text-left flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="w-9 h-9 rounded-xl bg-[#8FD19E]/20 text-[#8FD19E] flex items-center justify-center">
+                  <i data-lucide="award" class="w-5 h-5"></i>
+                </span>
+                <span class="text-[11px] font-semibold text-[#E3EAE4]/75">Đội ngũ giảng dạy</span>
+              </div>
+              <h2 class="type-h3 font-bold font-heading text-[#F8F7F2]">
+                Huấn luyện viên tận tâm
+              </h2>
+              <p class="text-xs sm:text-sm text-[#E3EAE4]/90 mt-1 leading-relaxed">
+                Giàu kinh nghiệm giảng dạy trẻ em, từng thi đấu và đạt giải tại các giải Cờ vua cấp Tỉnh, TP và Quốc gia.
+              </p>
+            </div>
+            <span class="mt-3 pt-2 border-t border-white/10 text-xs font-semibold text-[#8FD19E] inline-flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
+              <span>Tìm hiểu đội ngũ HLV</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         B.2 VỀ BRIGHT CHESS & 4 GIÁ TRỊ CỐT LÕI (#ve-chung-toi)
+         Mô hình chữ F (F-Pattern): Các thẻ bo góc 16px, bóng đổ dịu trên nền trắng ngà #F3F1EA
+         ====================================================================== -->
+    <section id="ve-chung-toi" data-page-section="home" class="chess-section-bg py-16 sm:py-24 bg-[#F3F1EA] dark:bg-[#141D17] transition-colors">
+      <!-- Họa tiết quân cờ trang trí nền tinh tế -->
+      <div class="hidden lg:block absolute top-14 right-10 text-8xl text-[#24452B]/[0.045] dark:text-[#E5C158]/[0.05] select-none pointer-events-none animate-float-slow" aria-hidden="true">♕</div>
+      <div class="hidden lg:block absolute bottom-20 left-10 text-7xl text-[#24452B]/[0.04] dark:text-white/[0.04] select-none pointer-events-none animate-float-reverse" aria-hidden="true">♖</div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Câu chuyện & Sứ mệnh giáo dục (Bố cục cân đối ở trung tâm sau khi lược bỏ thẻ bên phải) -->
+        <div class="max-w-4xl mx-auto mb-16 reveal-on-scroll">
+          <div class="academy-card p-6 sm:p-10 lg:p-12 border border-[#24452B]/10 dark:border-white/10">
+            <div class="flex flex-col items-start sm:items-center sm:text-center space-y-5">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#24452B]/10 dark:bg-white/10 text-[#24452B] dark:text-[#E5C158] font-bold text-xs uppercase tracking-wider">
+                <i data-lucide="compass" class="w-4 h-4 text-[#D95D43]"></i>
+                <span>Câu chuyện &amp; sứ mệnh giáo dục</span>
+              </div>
+
+              <h2 class="type-h2 font-extrabold font-heading text-[#1F3B25] dark:text-[#F8F7F2]">
+                Học viện trí tuệ hiện đại – Nơi mỗi nước cờ kiến tạo bản lĩnh tương lai
+              </h2>
+
+              <p class="text-base sm:text-lg text-[#34463B] dark:text-[#E3EAE4] leading-relaxed max-w-3xl">
+                <strong>Bright Chess</strong> hướng đến việc giúp trẻ <strong>từ 4 tuổi trở lên</strong> phát triển toàn diện thông qua cờ vua. Không chỉ học cách chơi hay giành chiến thắng, các em còn được rèn luyện <strong>tư duy logic, khả năng tập trung, tính kiên nhẫn, kỷ luật và bản lĩnh trước thử thách</strong>.
+              </p>
+
+              <blockquote class="w-full p-5 sm:p-6 rounded-2xl bg-[#FAF9F5] dark:bg-[#18221B] border-l-4 border-[#24452B] dark:border-[#E5C158] shadow-sm text-sm sm:text-base text-[#34463B] dark:text-[#E3EAE4] italic text-left">
+                “Chúng tôi mong muốn mỗi đứa trẻ khi đến với Bright Chess không chỉ tiến bộ trên bàn cờ, mà còn biết <strong>suy nghĩ trước khi hành động</strong>, tự tin đưa ra quyết định, bình tĩnh trước khó khăn và trưởng thành hơn trong cuộc sống. Từng ván đấu là cơ hội để các em học cách lắng nghe, tôn trọng đối thủ và kiên trì theo đuổi mục tiêu đến cùng. Bright Chess tin rằng nền tảng tư duy vững vàng hôm nay sẽ trở thành hành trang quý giá đồng hành cùng trẻ trên mọi chặng đường học tập và phát triển sau này.”
+              </blockquote>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grid 4 Giá trị giáo dục cốt lõi -->
+        <div class="text-center max-w-6xl mx-auto mb-10 reveal-on-scroll">
+          <span class="text-xs font-bold uppercase tracking-widest text-[#D95D43] dark:text-[#E5C158]">
+            Giá trị giáo dục cốt lõi dành cho trẻ từ 4 tuổi trở lên
+          </span>
+          <h3 class="type-h2 md:whitespace-nowrap font-extrabold font-heading text-[#1F3B25] dark:text-[#F8F7F2] mt-2">
+            Vì sao phụ huynh nên tin chọn Bright Chess?
+          </h3>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal-on-scroll">
+          <!-- Giá trị 1 -->
+          <div class="academy-card p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-[#24452B] text-[#E5C158] flex items-center justify-center mb-5 shadow-sm">
+                <i data-lucide="brain-circuit" class="w-6 h-6"></i>
+              </div>
+              <h4 class="text-lg font-bold font-heading text-[#1F3B25] dark:text-[#F8F7F2] mb-2.5">
+                Rèn luyện tư duy logic và chiến lược
+              </h4>
+              <p class="text-sm text-[#34463B] dark:text-[#E3EAE4] leading-relaxed">
+                Giúp trẻ hình thành thói quen phân tích nguyên nhân – kết quả, biết lập kế hoạch và nhìn nhận vấn đề đa chiều trước mỗi nước đi trên bàn cờ.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-[#24452B]/10 dark:border-white/10 text-xs font-semibold text-[#3D7A49] dark:text-[#68B678]">
+              ✓ Hình thành tư duy có hệ thống
+            </div>
+          </div>
+
+          <!-- Giá trị 2 -->
+          <div class="academy-card p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-[#D95D43] text-[#F8F7F2] flex items-center justify-center mb-5 shadow-sm">
+                <i data-lucide="target" class="w-6 h-6"></i>
+              </div>
+              <h4 class="text-lg font-bold font-heading text-[#1F3B25] dark:text-[#F8F7F2] mb-2.5">
+                Tăng cường khả năng tập trung
+              </h4>
+              <p class="text-sm text-[#34463B] dark:text-[#E3EAE4] leading-relaxed">
+                Thông qua các buổi học 90 phút sinh động và hoạt động thực hành giải thế cờ, trẻ rèn luyện sự chú ý liên tục và giảm thói quen xao nhãng.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-[#24452B]/10 dark:border-white/10 text-xs font-semibold text-[#3D7A49] dark:text-[#68B678]">
+              ✓ Duy trì sự chú ý bền bỉ
+            </div>
+          </div>
+
+          <!-- Giá trị 3 -->
+          <div class="academy-card p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-[#24452B] text-[#E5C158] flex items-center justify-center mb-5 shadow-sm">
+                <i data-lucide="hourglass" class="w-6 h-6"></i>
+              </div>
+              <h4 class="text-lg font-bold font-heading text-[#1F3B25] dark:text-[#F8F7F2] mb-2.5">
+                Hình thành tính kiên nhẫn và kỷ luật
+              </h4>
+              <p class="text-sm text-[#34463B] dark:text-[#E3EAE4] leading-relaxed">
+                Nguyên tắc “chạm quân là đi” và văn hóa thi đấu tôn trọng đối thủ giúp trẻ học cách kiểm soát cảm xúc, kiềm chế sự nóng vội và tuân thủ quy tắc.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-[#24452B]/10 dark:border-white/10 text-xs font-semibold text-[#3D7A49] dark:text-[#68B678]">
+              ✓ Suy nghĩ kỹ trước khi hành động
+            </div>
+          </div>
+
+          <!-- Giá trị 4 -->
+          <div class="academy-card p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-[#D95D43] text-[#F8F7F2] flex items-center justify-center mb-5 shadow-sm">
+                <i data-lucide="shield" class="w-6 h-6"></i>
+              </div>
+              <h4 class="text-lg font-bold font-heading text-[#1F3B25] dark:text-[#F8F7F2] mb-2.5">
+                Rèn luyện bản lĩnh, khả năng đưa ra quyết định
+              </h4>
+              <p class="text-sm text-[#34463B] dark:text-[#E3EAE4] leading-relaxed">
+                Trong mỗi ván đấu, học viên tự đánh giá tình huống và đưa ra lựa chọn dưới áp lực thời gian, từ đó bồi dưỡng sự tự tin và bình tĩnh trước khó khăn.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-[#24452B]/10 dark:border-white/10 text-xs font-semibold text-[#3D7A49] dark:text-[#68B678]">
+              ✓ Tự tin lựa chọn và chịu trách nhiệm
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================================================================
+             B.3 CƠ SỞ VẬT CHẤT TIÊU CHUẨN (LƯỚI 3 CỘT CÂN ĐỐI)
+             ================================================================== -->
+        <div class="mt-20 reveal-on-scroll">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+            <div>
+              <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#24452B] text-[#E5C158] text-xs font-bold uppercase tracking-wider">
+                <i data-lucide="building-2" class="w-3.5 h-3.5"></i>
+                <span>Cơ sở vật chất tại Bright Chess</span>
+              </span>
+              <h3 class="type-h2 font-extrabold font-heading text-[#1F3B25] dark:text-[#F8F7F2] mt-2">
+                Không gian học tập đạt tiêu chuẩn – Đầy đủ tiện nghi
+              </h3>
+            </div>
+          </div>
+
+          <!-- Grid 3 Tiện ích Thực tế (Cân đối chiều cao và khoảng cách) -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <!-- Tiện ích 1 -->
+            <div class="academy-card p-6 sm:p-8 bg-gradient-to-br from-[#274A2E] to-[#1D3822] text-[#F8F7F2] flex flex-col justify-between">
+              <div class="space-y-4">
+                <div class="w-12 h-12 rounded-2xl bg-[#E5C158] text-[#1F3B25] flex items-center justify-center font-bold shadow-sm">
+                  <i data-lucide="crown" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-[#E5C158]">Trang thiết bị thi đấu</span>
+                  <h4 class="text-xl font-bold font-heading text-[#F8F7F2] mt-1 mb-2">
+                    Bàn cờ, quân cờ và đồng hồ thi đấu tiêu chuẩn
+                  </h4>
+                  <p class="text-sm text-[#E3EAE4] leading-relaxed">
+                    Trang bị đồng bộ bàn cờ tiêu chuẩn chống lóa, bộ quân cờ chuẩn thi đấu và đồng hồ bấm giờ chuyên dụng, giúp học viên làm quen cảm giác thực chiến ngay từ những buổi học đầu tiên.
+                  </p>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2 pt-5 mt-5 border-t border-white/12">
+                <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-semibold text-[#E5C158]">✓ Bàn cờ tiêu chuẩn</span>
+                <span class="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-semibold text-[#E5C158]">✓ Đồng hồ thi đấu chuyên dụng</span>
+              </div>
+            </div>
+
+            <!-- Tiện ích 2 -->
+            <div class="academy-card p-6 sm:p-8 flex flex-col justify-between">
+              <div class="space-y-4">
+                <div class="w-12 h-12 rounded-2xl bg-[#D95D43]/15 text-[#D95D43] flex items-center justify-center font-bold">
+                  <i data-lucide="tv" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-[#D95D43]">Giảng dạy trực quan</span>
+                  <h4 class="text-xl font-bold font-heading text-[#1F3B25] dark:text-[#F8F7F2] mt-1 mb-2">
+                    Phòng học trang bị Smart TV và máy lạnh thoáng mát
+                  </h4>
+                  <p class="text-sm text-[#34463B] dark:text-[#E3EAE4] leading-relaxed">
+                    Bài giảng và phân tích ván đấu được trình chiếu trực quan trên màn hình Smart TV độ phân giải cao. Phòng học luôn bật máy lạnh thoáng mát với hệ thống ánh sáng tiêu chuẩn học đường.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-5 pt-4 border-t border-[#24452B]/10 dark:border-white/10 text-xs font-semibold text-[#3D7A49] dark:text-[#68B678]">
+                ✓ Minh họa trực quan • Không gian yên tĩnh
+              </div>
+            </div>
+
+            <!-- Tiện ích 3 -->
+            <div class="academy-card p-6 sm:p-8 flex flex-col justify-between border border-[#E5C158]/40">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 rounded-2xl bg-[#E5C158] text-[#1F3B25] flex items-center justify-center font-bold shadow-sm">
+                    <i data-lucide="armchair" class="w-6 h-6"></i>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-[#24452B] text-[#E5C158] text-xs font-bold">
+                    Tiện ích phụ huynh
+                  </span>
+                </div>
+                <div>
+                  <h4 class="text-xl font-bold font-heading text-[#1F3B25] dark:text-[#F8F7F2] mt-1 mb-2">
+                    Khu vực phòng chờ tiện nghi &amp; góc giải trí sau giờ học
+                  </h4>
+                  <p class="text-sm text-[#34463B] dark:text-[#E3EAE4] leading-relaxed">
+                    Trong thời gian chờ học viên học tập hoặc kiểm tra trình độ đầu vào, phụ huynh có không gian nghỉ ngơi thoáng mát, ghế ngồi êm ái và thuận tiện trao đổi cùng giáo vụ. Bên cạnh đó, trung tâm còn bố trí khu vực phòng chờ có các trò chơi giải trí nhẹ nhàng giúp học viên thư giãn và giao lưu cùng bạn bè sau giờ học.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-5 pt-4 border-t border-[#24452B]/10 dark:border-white/10 flex flex-wrap gap-2.5 text-xs font-semibold text-[#24452B] dark:text-[#E5C158]">
+                <span>✓ Trò chơi giải trí sau giờ học</span>
+                <span>•</span>
+                <span>✓ Không gian thoáng mát</span>
+                <span>•</span>
+                <span>✓ Tư vấn lộ trình 1-1</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         C. TRANG RIÊNG: KHÓA HỌC & LỘ TRÌNH ĐÀO TẠO THEO LEVEL (#khoa-hoc)
+         Chỉ hiển thị khi người dùng ấn chọn "Khóa học & Lộ trình"
+         ====================================================================== -->
+    <section id="khoa-hoc" data-page-section="khoa-hoc" class="hidden chess-section-bg py-10 sm:py-16 bg-[#FAF9F5] dark:bg-[#18221B] transition-colors min-h-[75vh]">
+      <!-- Họa tiết quân cờ trang trí nền tinh tế -->
+      <div class="hidden lg:block absolute top-16 right-12 text-8xl text-[#24452B]/[0.045] dark:text-[#E5C158]/[0.05] select-none pointer-events-none animate-float-slow" aria-hidden="true">♗</div>
+      <div class="hidden lg:block absolute bottom-24 left-10 text-7xl text-[#24452B]/[0.04] dark:text-white/[0.04] select-none pointer-events-none animate-float-reverse" aria-hidden="true">♘</div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Thanh điều hướng phụ (Breadcrumb quay lại Trang chủ) -->
+        <div class="mb-8 flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-[#24452B]/10 dark:border-white/10">
+          <a href="#trang-chu" class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#24452B] dark:text-[#E5C158] hover:underline">
+            <i data-lucide="arrow-left" class="w-4 h-4"></i>
+            <span>Quay lại trang chủ</span>
+          </a>
+          <div class="text-xs text-[#5C6F63] dark:text-[#B6C4B9] font-medium">
+            <span>Trang chủ</span>
+            <span class="mx-1.5">/</span>
+            <span class="text-[#1F3B25] dark:text-[#F8F7F2] font-bold">Khóa học &amp; Lộ trình đào tạo theo LEVEL</span>
+          </div>
+        </div>
+
+        <!-- Tiêu đề phân khu lộ trình -->
+        <div class="text-center max-w-6xl mx-auto mb-10 reveal-on-scroll">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#24452B] text-[#E5C158] font-bold text-xs uppercase tracking-wider mb-3">
+            <i data-lucide="route" class="w-4 h-4"></i>
+            <span>Lộ trình đào tạo theo LEVEL</span>
+          </div>
+          <h2 class="type-h2-single lg:whitespace-nowrap font-extrabold font-heading text-[#1F3B25] dark:text-[#F8F7F2]">
+            Chương trình học và kỹ năng cần đạt theo từng LEVEL
+          </h2>
+          <p class="text-sm sm:text-base text-[#5C6F63] dark:text-[#B6C4B9] mt-3 max-w-3xl mx-auto">
+            Lộ trình đào tạo tại Bright Chess gồm Nhập Môn (KID 1 – KID 2), Vỡ lòng, Cơ bản, Trung cấp đến Nâng cao &amp; Thi đấu. Hãy chọn từng khối lớp hoặc từng <strong>LEVEL</strong> bên dưới để xem chi tiết nội dung học và chuẩn đầu ra.
+          </p>
+        </div>
+
+        <!-- Gợi ý khóa học: Bộ lọc lựa chọn khóa học theo 2 tiêu chí độc lập -->
+        <div id="course-advisor-box" class="relative overflow-hidden mb-10 p-5 sm:p-8 rounded-3xl bg-[#F3F1EA] dark:bg-[#141D17] border border-[#24452B]/15 dark:border-[#E5C158]/20 shadow-lg shadow-[#24452B]/[0.04] reveal-on-scroll">
+          <!-- Họa tiết quân cờ nền tinh tế -->
+          <div class="hidden lg:block absolute -right-4 -top-4 text-[120px] text-[#24452B]/[0.03] dark:text-[#E5C158]/[0.04] select-none pointer-events-none" aria-hidden="true">♞</div>
+
+          <div class="relative flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 mb-6 border-b border-[#24452B]/10 dark:border-white/10">
+            <div class="flex items-center gap-3.5">
+              <span class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#E5C158] to-[#D4AE3E] text-[#1F3B25] flex items-center justify-center font-bold shrink-0 shadow-md shadow-[#E5C158]/20">
+                <i data-lucide="compass" class="w-6 h-6"></i>
+              </span>
+              <div>
+                <h3 class="type-h3 font-extrabold font-heading text-[#1F3B25] dark:text-[#F8F7F2]">
+                  Gợi ý khóa học: Bộ lọc gợi ý lộ trình theo độ tuổi và mức độ hiểu biết
+                </h3>
+                <p class="text-sm text-[#5C6F63] dark:text-[#B6C4B9] mt-0.5">
+                  Chọn độ tuổi của học viên và mức độ hiểu biết cờ vua hiện tại để nhận gợi ý LEVEL phù hợp:
+                </p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#3D7A49]/12 dark:bg-[#68B678]/15 text-xs font-bold text-[#24452B] dark:text-[#68B678] shrink-0 self-start sm:self-center">
+              <span class="w-2 h-2 rounded-full bg-[#3D7A49] dark:bg-[#68B678] animate-pulse"></span>
+              <span>✓ Tự động đối chiếu chương trình đào tạo</span>
+            </span>
+          </div>
+
+          <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+            <!-- Cột chọn 2 tiêu chí (7 cột) -->
+            <div class="lg:col-span-7 space-y-6">
+              <!-- Tiêu chí 1: Độ tuổi của học viên -->
+              <div class="p-4 sm:p-5 rounded-2xl bg-white/70 dark:bg-[#1A261E]/80 border border-[#24452B]/10 dark:border-white/10">
+                <label class="flex items-center gap-2 text-sm font-bold text-[#1F3B25] dark:text-[#F8F7F2] mb-3">
+                  <span class="w-6 h-6 rounded-lg bg-[#24452B] text-[#E5C158] text-xs font-extrabold flex items-center justify-center shrink-0">1</span>
+                  <span>1. Chọn độ tuổi của học viên (từ 4 tuổi trở lên):</span>
+                </label>
+                <div id="advisor-age-options" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                  <!-- Render bởi js/app.js -->
+                </div>
+              </div>
+
+              <!-- Tiêu chí 2: Mức độ hiểu biết cờ vua hiện tại -->
+              <div class="p-4 sm:p-5 rounded-2xl bg-white/70 dark:bg-[#1A261E]/80 border border-[#24452B]/10 dark:border-white/10">
+                <label class="flex items-center gap-2 text-sm font-bold text-[#1F3B25] dark:text-[#F8F7F2] mb-3">
+                  <span class="w-6 h-6 rounded-lg bg-[#D95D43] text-[#F8F7F2] text-xs font-extrabold flex items-center justify-center shrink-0">2</span>
+                  <span>2. Chọn mức độ hiểu biết cờ vua hiện tại:</span>
+                </label>
+                <div id="advisor-knowledge-options" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <!-- Render bởi js/app.js -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Cột hiển thị kết quả gợi ý LEVEL (5 cột) -->
+            <div id="advisor-result-box" class="lg:col-span-5 flex">
+              <!-- Render bởi js/app.js -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Thanh lựa chọn nhanh từng LEVEL (KID 1, KID 2 & LEVEL 1 -> LEVEL 8) -->
+        <div class="mb-6 overflow-x-auto pb-2 reveal-on-scroll">
+          <div id="roadmap-level-nodes" class="grid grid-cols-5 sm:grid-cols-10 gap-2 min-w-[680px]">
+            <!-- Được render tự động bởi js/app.js -->
+          </div>
+        </div>
+
+        <!-- 5 Tab Lộ trình chính (Interactive Tabs: Nhập Môn, Vỡ lòng, Cơ bản, Trung cấp, Nâng cao) -->
+        <div id="roadmap-stage-tabs" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5 mb-8 reveal-on-scroll">
+          <!-- Được render tự động bởi js/app.js -->
+        </div>
+
+        <!-- Khung Chi tiết Giai đoạn & Chuẩn đầu ra theo từng LEVEL -->
+        <div id="roadmap-stage-detail" class="reveal-on-scroll">
+          <!-- Được render tự động bởi js/app.js -->
+        </div>
+
+        <!-- ==================================================================
+             C.2 HÌNH THỨC HỌC & THỜI LƯỢNG TIÊU CHUẨN
+             ================================================================== -->
+        <div class="mt-16 grid grid-cols-1 lg:grid-cols-3 gap-6 reveal-on-scroll">
+          <!-- Thẻ 1: Học trực tiếp (Offline) -->
+          <div class="academy-card p-6 sm:p-7 border-t-4 border-t-[#24452B]">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-[#24452B] text-[#E5C158] flex items-center justify-center shrink-0">
+                <i data-lucide="users" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <span class="text-xs font-bold uppercase text-[#3D7A49] dark:text-[#68B678]">Hình thức trực tiếp</span>
+                <h3 class="text-lg font-bold font-heading text-[#1F3B25] dark:text-[#F8F7F2]">
+                  Học trực tiếp tại trung tâm
+                </h3>
+              </div>
+            </div>
+            <p class="text-sm text-[#34463B] dark:text-[#E3EAE4] leading-relaxed">
+              Tương tác trực tiếp cùng huấn luyện viên và bạn học trên bàn cờ tiêu chuẩn, kết hợp màn hình Smart TV minh họa trực quan và thực hành đối kháng mỗi buổi học.
+            </p>
+          </div>
+
+          <!-- Thẻ 2: Học trực tuyến (Online) -->
+          <div class="academy-card p-6 sm:p-7 border-t-4 border-t-[#D95D43]">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-[#D95D43] text-[#F8F7F2] flex items-center justify-center shrink-0">
+                <i data-lucide="laptop" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <span class="text-xs font-bold uppercase text-[#D95D43]">Hình thức trực tuyến</span>
+                <h3 class="text-lg font-bold font-heading text-[#1F3B25] dark:text-[#F8F7F2]">
+                  Học trực tuyến tương tác hai chiều
+                </h3>
+              </div>
+            </div>
+            <p class="text-sm text-[#34463B] dark:text-[#E3EAE4] leading-relaxed">
+              Lớp học sĩ số nhỏ qua nền tảng cờ vua trực tuyến kết hợp gọi video hai chiều, giúp huấn luyện viên theo sát từng nước đi và thuận tiện cho học viên ở xa.
+            </p>
+          </div>
+
+          <!-- Thẻ 3: Thời lượng tiêu chuẩn -->
+          <div class="academy-card p-6 sm:p-7 bg-[#24452B] text-[#F8F7F2] border-t-4 border-t-[#E5C158]">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-[#E5C158] text-[#1F3B25] flex items-center justify-center shrink-0">
+                <i data-lucide="clock" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <span class="text-xs font-bold uppercase text-[#E5C158]">Thời lượng học tập</span>
+                <h3 class="text-lg font-bold font-heading text-[#F8F7F2]">
+                  90 phút / buổi – 02 buổi / tuần
+                </h3>
+              </div>
+            </div>
+            <p class="text-sm text-[#E3EAE4] leading-relaxed">
+              Cấu trúc buổi học 90 phút cân đối giữa: <strong>30 phút</strong> lý thuyết &amp; phân tích chiến thuật trên Smart TV + <strong>30 phút</strong> giải bài tập thế cờ + <strong>30 phút</strong> thực hành ván đấu.
+            </p>
+          </div>
+        </div>
+
+        <!-- ==================================================================
+             C.3 LỊCH HỌC TẠI TRUNG TÂM (TÁCH RIÊNG: LỊCH TRONG TUẦN & LỊCH CUỐI TUẦN)
+             ================================================================== -->
+        <div id="lich-hoc-khu-vuc" class="mt-16 p-6 sm:p-10 rounded-3xl bg-[#F3F1EA] dark:bg-[#141D17] border border-[#24452B]/10 dark:border-white/10 reveal-on-scroll">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8">
+            <div>
+              <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#E5C158] text-[#1F3B25] font-bold text-xs uppercase tracking-wider">
+                <i data-lucide="calendar-days" class="w-4 h-4"></i>
+                <span>Thời khóa biểu đào tạo</span>
+              </span>
+              <h3 class="type-h2 font-extrabold font-heading text-[#1F3B25] dark:text-[#F8F7F2] mt-2">
+                Lịch học trong tuần và lịch học cuối tuần
+              </h3>
+              <p class="text-xs sm:text-sm text-[#5C6F63] dark:text-[#B6C4B9] mt-1">
+                Lịch học được tách riêng thành hai khu vực để phụ huynh dễ dàng tra cứu và chọn khung giờ đăng ký học thử phù hợp.
+              </p>
+            </div>
+
+            <!-- Bộ lọc chuyển nhanh giữa Lịch học trong tuần & Lịch học cuối tuần (Rất tiện trên điện thoại) -->
+            <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Bộ lọc khu vực lịch học">
+              <button
+                type="button"
+                data-schedule-tab="all"
+                class="px-3.5 py-2 rounded-xl bg-[#24452B] text-[#E5C158] font-bold text-xs sm:text-sm border border-[#24452B]/15 cursor-pointer transition"
+              >
+                Tất cả lịch học
+              </button>
+              <button
+                type="button"
+                data-schedule-tab="weekday"
+                class="px-3.5 py-2 rounded-xl bg-white dark:bg-[#202E24] text-[#1F3B25] dark:text-[#F8F7F2] font-semibold text-xs sm:text-sm border border-[#24452B]/15 dark:border-white/15 cursor-pointer transition"
+              >
+                A. Lịch trong tuần (Thứ 2 – Thứ 6)
+              </button>
+              <button
+                type="button"
+                data-schedule-tab="weekend"
+                class="px-3.5 py-2 rounded-xl bg-white dark:bg-[#202E24] text-[#1F3B25] dark:text-[#F8F7F2] font-semibold text-xs sm:text-sm border border-[#24452B]/15 dark:border-white/15 cursor-pointer transition"
+              >
+                B. Lịch cuối tuần (Thứ 7 &amp; CN)
+              </button>
+            </div>
+          </div>
+
+          <!-- KHU VỰC A: LỊCH HỌC TRONG TUẦN (THỨ HAI – THỨ SÁU) -->
+          <div id="weekday-schedule-block" class="mb-10 pb-10 border-b border-[#24452B]/12 dark:border-white/12">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-[#24452B] text-[#E5C158] font-bold text-sm flex items-center justify-center shrink-0">
+                  A
+                </span>
+                <div>
+                  <h4 class="text-lg sm:text-xl font-bold font-heading text-[#1F3B25] dark:text-[#F8F7F2]">
+                    Lịch học trong tuần (Thứ Hai – Thứ Sáu)
+                  </h4>
+                  <p class="text-xs sm:text-sm text-[#5C6F63] dark:text-[#B6C4B9]">
+                    Dành cho các lớp học tổ chức từ thứ Hai đến thứ Sáu (trực tiếp và trực tuyến).
+                  </p>
+                </div>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-[#24452B]/10 dark:bg-white/10 text-[#24452B] dark:text-[#E5C158] text-xs font-bold self-start sm:self-center">
+                Thứ Hai – Thứ Sáu
+              </span>
+            </div>
+
+            <!-- Danh sách ca học trong tuần (hoặc thông báo xếp lớp thực tế nếu chưa có ca cố định) -->
+            <div id="weekday-schedule-grid">
+              <!-- Được render bởi js/app.js -->
+            </div>
+          </div>
+
+          <!-- KHU VỰC B: LỊCH HỌC CUỐI TUẦN (THỨ BẢY & CHỦ NHẬT) -->
+          <div id="weekend-schedule-block">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-[#D95D43] text-[#F8F7F2] font-bold text-sm flex items-center justify-center shrink-0">
+                  B
+                </span>
+                <div>
+                  <h4 class="text-lg sm:text-xl font-bold font-heading text-[#1F3B25] dark:text-[#F8F7F2]">
+                    Lịch học cuối tuần (Thứ Bảy &amp; Chủ Nhật)
+                  </h4>
+                  <p class="text-xs sm:text-sm text-[#5C6F63] dark:text-[#B6C4B9]">
+                    Dành cho các lớp học cố định vào Thứ Bảy và Chủ Nhật với 4 ca học tiêu chuẩn (90 phút/ca).
+                  </p>
+                </div>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-[#E5C158] text-[#1F3B25] text-xs font-bold self-start sm:self-center">
+                4 ca học cố định • Thứ 7 &amp; Chủ Nhật
+              </span>
+            </div>
+
+            <!-- Grid 4 Ca Học Cuối Tuần (Ca 1, Ca 2, Ca 3, Ca 4) -->
+            <div id="weekend-schedule-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              <!-- Được render bởi js/app.js -->
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         D. TRANG RIÊNG: ĐỘI NGŨ HUẤN LUYỆN VIÊN (#huan-luyen-vien)
+         Chỉ hiển thị khi người dùng ấn chọn "Huấn luyện viên"
+         ====================================================================== -->
+    <section id="huan-luyen-vien" data-page-section="huan-luyen-vien" class="hidden chess-section-bg py-10 sm:py-16 bg-[#F3F1EA] dark:bg-[#141D17] transition-colors min-h-[75vh]">
+      <!-- Họa tiết quân cờ trang trí nền tinh tế -->
+      <div class="hidden lg:block absolute top-16 right-12 text-8xl text-[#24452B]/[0.045] dark:text-[#E5C158]/[0.05] select-none pointer-events-none animate-float-slow" aria-hidden="true">♔</div>
+      <div class="hidden lg:block absolute bottom-20 left-10 text-7xl text-[#24452B]/[0.04] dark:text-white/[0.04] select-none pointer-events-none animate-float-reverse" aria-hidden="true">♙</div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Thanh điều hướng phụ (Breadcrumb quay lại Trang chủ) -->
+        <div class="mb-8 flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-[#24452B]/10 dark:border-white/10">
+          <a href="#trang-chu" class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#24452B] dark:text-[#E5C158] hover:underline">
+            <i data-lucide="arrow-left" class="w-4 h-4"></i>
+            <span>Quay lại trang chủ</span>
+          </a>
+          <div class="text-xs text-[#5C6F63] dark:text-[#B6C4B9] font-medium">
+            <span>Trang chủ</span>
+            <span class="mx-1.5">/</span>
+            <span class="text-[#1F3B25] dark:text-[#F8F7F2] font-bold">Đội ngũ huấn luyện viên</span>
+          </div>
+        </div>
+
+        <div class="text-center max-w-3xl mx-auto mb-12 reveal-on-scroll">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#24452B] text-[#E5C158] font-bold text-xs uppercase tracking-wider mb-3">
+            <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+            <span>Chuyên môn vững vàng &amp; Thực chiến giải đấu</span>
+          </div>
+
+          <h2 class="type-h2 font-extrabold font-heading text-[#1F3B25] dark:text-[#F8F7F2]">
+            Đội ngũ huấn luyện viên giàu kinh nghiệm và tận tâm
+          </h2>
+
+          <p class="text-base sm:text-lg text-[#34463B] dark:text-[#E3EAE4] mt-3 leading-relaxed">
+            <strong>100% huấn luyện viên tại Bright Chess</strong> có từ <strong>2 – 3 năm kinh nghiệm giảng dạy trẻ em</strong>, từng trực tiếp thi đấu và <strong>đạt thành tích cao tại các giải Cờ vua cấp Tỉnh, Thành phố và Quốc gia</strong>.
+          </p>
+        </div>
+
+        <!-- 3 Tiêu chuẩn Đội ngũ Huấn luyện viên -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10 reveal-on-scroll">
+          <div class="p-4 rounded-2xl bg-white dark:bg-[#202E24] border border-[#24452B]/10 dark:border-white/10 flex items-center gap-3.5">
+            <span class="w-11 h-11 rounded-xl bg-[#24452B] text-[#E5C158] flex items-center justify-center shrink-0 font-bold">
+              <i data-lucide="medal" class="w-5 h-5"></i>
+            </span>
+            <div class="text-xs sm:text-sm">
+              <strong class="block text-[#1F3B25] dark:text-[#F8F7F2] font-bold">Thành tích thi đấu thực tế</strong>
+              <span class="text-[#5C6F63] dark:text-[#B6C4B9]">Đạt giải tại các kỳ thi cấp Tỉnh, Thành phố &amp; Quốc gia</span>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-white dark:bg-[#202E24] border border-[#24452B]/10 dark:border-white/10 flex items-center gap-3.5">
+            <span class="w-11 h-11 rounded-xl bg-[#D95D43] text-[#F8F7F2] flex items-center justify-center shrink-0 font-bold">
+              <i data-lucide="heart-handshake" class="w-5 h-5"></i>
+            </span>
+            <div class="text-xs sm:text-sm">
+              <strong class="block text-[#1F3B25] dark:text-[#F8F7F2] font-bold">2 – 3+ năm kinh nghiệm giảng dạy</strong>
+              <span class="text-[#5C6F63] dark:text-[#B6C4B9]">Thấu hiểu tâm lý trẻ từ 4 tuổi trở lên, truyền cảm hứng học tập</span>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-white dark:bg-[#202E24] border border-[#24452B]/10 dark:border-white/10 flex items-center gap-3.5">
+            <span class="w-11 h-11 rounded-xl bg-[#3D7A49]/15 text-[#24452B] dark:text-[#68B678] flex items-center justify-center shrink-0 font-bold">
+              <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+            </span>
+            <div class="text-xs sm:text-sm">
+              <strong class="block text-[#1F3B25] dark:text-[#F8F7F2] font-bold">Theo dõi tiến độ theo LEVEL</strong>
+              <span class="text-[#5C6F63] dark:text-[#B6C4B9]">Cập nhật nhận xét định kỳ cho phụ huynh sau mỗi LEVEL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grid 4 Thẻ Hồ sơ Huấn luyện viên (Coach Cards) -->
+        <div id="coaches-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 reveal-on-scroll">
+          <!-- Được render bởi js/app.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         E. TRANG RIÊNG: BẢNG XẾP HẠNG GIẢI ĐẤU & TIN TỨC SỰ KIỆN (#bang-xep-hang)
+         Đang tạm ẩn theo cấu hình features.enableLeaderboardAndNews = false.
+         Mã nguồn và dữ liệu được giữ nguyên để mở lại khi cần.
+         ====================================================================== -->
+    <section id="bang-xep-hang" data-page-section="bang-xep-hang" class="hidden chess-section-bg py-10 sm:py-16 bg-[#FAF9F5] dark:bg-[#18221B] transition-colors min-h-[75vh]" aria-hidden="true">
+      <div class="hidden lg:block absolute top-16 right-12 text-8xl text-[#24452B]/[0.045] dark:text-[#E5C158]/[0.05] select-none pointer-events-none animate-float-slow" aria-hidden="true">♛</div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Thanh điều hướng phụ (Breadcrumb quay lại Trang chủ) -->
+        <div class="mb-8 flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-[#24452B]/10 dark:border-white/10">
+          <a href="#trang-chu" class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#24452B] dark:text-[#E5C158] hover:underline">
+            <i data-lucide="arrow-left" class="w-4 h-4"></i>
+            <span>Quay lại trang chủ</span>
+          </a>
+          <div class="text-xs text-[#5C6F63] dark:text-[#B6C4B9] font-medium">
+            <span>Trang chủ</span>
+            <span class="mx-1.5">/</span>
+            <span class="text-[#1F3B25] dark:text-[#F8F7F2] font-bold">Bảng xếp hạng &amp; Sự kiện</span>
+          </div>
+        </div>
+
+        <div class="text-center max-w-3xl mx-auto mb-12 reveal-on-scroll">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#24452B] text-[#E5C158] font-bold text-xs uppercase tracking-wider mb-3">
+            <i data-lucide="trophy" class="w-4 h-4"></i>
+            <span>Vinh danh học viên &amp; Hoạt động học viện</span>
+          </div>
+          <h2 class="type-h2 font-extrabold font-heading text-[#1F3B25] dark:text-[#F8F7F2]">
+            Bảng xếp hạng học viên và tin tức sự kiện
+          </h2>
+          <p class="text-sm sm:text-base text-[#5C6F63] dark:text-[#B6C4B9] mt-2">
+            Cập nhật kết quả thi đấu giải nội bộ hàng tháng và cẩm nang đồng hành cùng con học cờ vua hiệu quả.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start reveal-on-scroll">
+
+          <!-- Cột 1 (7 cột): Bảng xếp hạng học viên / giải đấu nội bộ (Leaderboard) -->
+          <div class="lg:col-span-7 academy-card p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 mb-5 border-b border-[#24452B]/10 dark:border-white/10">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-2xl bg-[#E5C158] text-[#1F3B25] flex items-center justify-center font-bold shadow-sm">
+                  <i data-lucide="trophy" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-[#D95D43]">Bảng vinh danh tháng</span>
+                  <h3 class="text-xl font-bold font-heading text-[#1F3B25] dark:text-[#F8F7F2]">
+                    Học viên tiêu biểu Bright Chess
+                  </h3>
+                </div>
+              </div>
+
+              <!-- Bộ lọc theo LEVEL (Tất cả, LEVEL 1-4, LEVEL 5-8) -->
+              <div class="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="Bộ lọc bảng xếp hạng">
+                <button
+                  type="button"
+                  data-leaderboard-filter="all"
+                  class="px-3 py-1.5 rounded-xl bg-[#24452B] text-[#E5C158] font-bold text-xs border border-[#24452B]/12 cursor-pointer transition"
+                >
+                  Tất cả
+                </button>
+                <button
+                  type="button"
+                  data-leaderboard-filter="level1-4"
+                  class="px-3 py-1.5 rounded-xl bg-white dark:bg-[#202E24] text-[#1F3B25] dark:text-[#F8F7F2] font-semibold text-xs border border-[#24452B]/12 dark:border-white/12 hover:border-[#E5C158] cursor-pointer transition"
+                >
+                  LEVEL 1–4
+                </button>
+                <button
+                  type="button"
+                  data-leaderboard-filter="level5-8"
+                  class="px-3 py-1.5 rounded-xl bg-white dark:bg-[#202E24] text-[#1F3B25] dark:text-[#F8F7F2] font-semibold text-xs border border-[#24452B]/12 dark:border-white/12 hover:border-[#E5C158] cursor-pointer transition"
+                >
+                  LEVEL 5–8
+                </button>
+              </div>
+            </div>
+
+            <!-- Bảng dữ liệu Xếp hạng -->
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-[#24452B]/15 dark:border-white/15 text-[11px] uppercase tracking-wider text-[#5C6F63] dark:text-[#B6C4B9] font-bold">
+                    <th class="py-2.5 px-3 sm:px-4">Hạng</th>
+                    <th class="py-2.5 px-3 sm:px-4">Họ tên học viên</th>
+                    <th class="py-2.5 px-3 sm:px-4">LEVEL</th>
+                    <th class="py-2.5 px-3 sm:px-4">Điểm tích lũy / Thành tích</th>
+                  </tr>
+                </thead>
+                <tbody id="leaderboard-tbody">
+                  <!-- Được render bởi js/app.js -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Cột 2 (5 cột): Tin tức & Sự kiện -->
+          <div class="lg:col-span-5 space-y-5">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2.5">
+                <span class="w-10 h-10 rounded-xl bg-[#24452B] text-[#E5C158] flex items-center justify-center">
+                  <i data-lucide="newspaper" class="w-5 h-5"></i>
+                </span>
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-[#3D7A49] dark:text-[#68B678]">Bản tin học viện</span>
+                  <h3 class="text-xl font-bold font-heading text-[#1F3B25] dark:text-[#F8F7F2]">
+                    Tin tức và sự kiện
+                  </h3>
+                </div>
+              </div>
+            </div>
+
+            <div id="news-list-container" class="space-y-4">
+              <!-- Được render bởi js/app.js -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         F. TRANG RIÊNG: KHU VỰC ĐĂNG KÝ HỌC THỬ MIỄN PHÍ (#dang-ky)
+         Chỉ hiển thị khi người dùng ấn chọn "Đăng ký học thử"
+         ====================================================================== -->
+    <section id="dang-ky" data-page-section="dang-ky" class="hidden py-10 sm:py-16 bg-[#EFECE4] dark:bg-[#141D17] transition-colors min-h-[75vh]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Thanh điều hướng phụ (Breadcrumb quay lại Trang chủ) -->
+        <div class="mb-8 flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-[#24452B]/10 dark:border-white/10">
+          <a href="#trang-chu" class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#24452B] dark:text-[#E5C158] hover:underline">
+            <i data-lucide="arrow-left" class="w-4 h-4"></i>
+            <span>Quay lại trang chủ</span>
+          </a>
+          <div class="text-xs text-[#5C6F63] dark:text-[#B6C4B9] font-medium">
+            <span>Trang chủ</span>
+            <span class="mx-1.5">/</span>
+            <span class="text-[#1F3B25] dark:text-[#F8F7F2] font-bold">Đăng ký học thử miễn phí</span>
+          </div>
+        </div>
+
+        <div class="rounded-3xl bg-[#24452B] text-[#F8F7F2] border border-[#E5C158]/45 shadow-xl overflow-hidden relative reveal-on-scroll">
+          <!-- Họa tiết trang trí góc mờ dịu -->
+          <div class="hidden lg:block absolute -right-10 -bottom-12 text-[180px] text-white/[0.03] select-none pointer-events-none" aria-hidden="true">♞</div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 p-6 sm:p-10 lg:p-14 items-center relative z-10">
+
+            <!-- Cột Trái (5 cột): Quyền lợi Học thử & Kiểm tra Trình độ 1-1 -->
+            <div class="lg:col-span-5 space-y-6">
+              <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#E5C158] text-[#1F3B25] font-bold text-xs sm:text-sm uppercase tracking-wide">
+                <i data-lucide="gift" class="w-4 h-4"></i>
+                <span>Ưu đãi dành cho học viên mới</span>
+              </div>
+
+              <h2 class="type-h2 font-extrabold font-heading text-[#F8F7F2]">
+                Đăng ký học thử <span class="text-[#E5C158]">miễn phí</span> cùng Bright Chess
+              </h2>
+
+              <p class="text-sm sm:text-base text-[#E3EAE4] leading-relaxed">
+                Dành cho trẻ từ 4 tuổi trở lên. Học viên được trực tiếp trải nghiệm môi trường học tập cờ vua chuẩn quốc tế trước khi phụ huynh quyết định đăng ký khóa học chính thức.
+              </p>
+
+              <!-- 2 Quyền lợi nổi bật -->
+              <div class="space-y-4">
+                <div class="p-4 rounded-2xl bg-white/[0.07] border border-[#E5C158]/35 flex items-start gap-3.5">
+                  <span class="w-10 h-10 rounded-xl bg-[#E5C158] text-[#1F3B25] flex items-center justify-center font-bold shrink-0 mt-0.5">
+                    01
+                  </span>
+                  <div>
+                    <h3 class="text-base font-bold font-heading text-[#E5C158]">
+                      Tặng ngay 01 buổi học thử miễn phí (90 phút)
+                    </h3>
+                    <p class="text-xs sm:text-sm text-[#E3EAE4] mt-1">
+                      Học viên được tham gia trọn vẹn 90 phút tìm hiểu kiến thức, giải thế cờ và thực hành đối kháng trên bàn cờ tiêu chuẩn.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-white/[0.07] border border-[#8FD19E]/35 flex items-start gap-3.5">
+                  <span class="w-10 h-10 rounded-xl bg-[#68B678] text-[#1F3B25] flex items-center justify-center font-bold shrink-0 mt-0.5">
+                    02
+                  </span>
+                  <div>
+                    <h3 class="text-base font-bold font-heading text-[#8FD19E]">
+                      Kiểm tra trình độ đầu vào 1-1 &amp; tư vấn lộ trình LEVEL
+                    </h3>
+                    <p class="text-xs sm:text-sm text-[#E3EAE4] mt-1">
+                      Huấn luyện viên trực tiếp đánh giá mức độ hiểu biết hiện tại và tư vấn LEVEL phù hợp (từ LEVEL 1 đến LEVEL 8).
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Hỗ trợ nhanh qua Hotline / Zalo -->
+              <div class="pt-2 flex flex-wrap items-center gap-4 text-xs sm:text-sm text-[#E3EAE4]">
+                <span class="flex items-center gap-2">
+                  <i data-lucide="phone-call" class="w-4 h-4 text-[#E5C158]"></i>
+                  <span>Hotline / Zalo: <strong class="text-[#F8F7F2]">035 256 2044</strong></span>
+                </span>
+                <span>•</span>
+                <span class="flex items-center gap-2">
+                  <i data-lucide="shield-check" class="w-4 h-4 text-[#8FD19E]"></i>
+                  <span>Bảo mật thông tin phụ huynh</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Cột Phải (7 cột): Form Đăng Ký Học Thử -->
+            <div class="lg:col-span-7">
+              <div class="bg-[#1B3520]/90 border border-white/15 rounded-2xl p-6 sm:p-8 shadow-lg">
+
+                <form id="trial-registration-form" class="space-y-4" novalidate>
+                  <div class="border-b border-white/12 pb-3 mb-2">
+                    <h3 class="text-lg sm:text-xl font-bold font-heading text-[#E5C158]">
+                      Phiếu đăng ký học thử &amp; kiểm tra trình độ đầu vào
+                    </h3>
+                    <p class="text-xs text-[#E3EAE4]/80 mt-0.5">
+                      Các trường có dấu (*) là bắt buộc. Những mục còn lại nếu phụ huynh chưa nhập sẽ được để trống.
+                    </p>
+                  </div>
+
+                  <!-- Thông báo lỗi nếu thiếu trường bắt buộc -->
+                  <div
+                    id="trial-form-error"
+                    class="hidden p-3.5 rounded-xl bg-[#B84230]/35 border border-[#D95D43] text-[#F8F7F2] text-xs sm:text-sm font-medium"
+                  ></div>
+
+                  <!-- Hàng 1: Cột B (HỌ VÀ TÊN CỦA BÉ) & Cột C (NĂM SINH CỦA BÉ) -->
+                  <div class="grid grid-cols-1 sm:grid-cols-12 gap-4">
+                    <!-- Cột B: HỌ VÀ TÊN CỦA BÉ (*) -->
+                    <div class="sm:col-span-8">
+                      <label for="trial-child-name" class="block text-xs sm:text-sm font-semibold text-[#F8F7F2] mb-1.5">
+                        Họ và tên của bé <span class="text-[#E5C158]">*</span>
+                      </label>
+                      <input
+                        type="text"
+                        id="trial-child-name"
+                        name="childName"
+                        required
+                        placeholder="VD: NGUYỄN VĂN A"
+                        class="w-full px-4 py-3 rounded-xl bg-[#FAF9F5] text-[#1F3B25] placeholder-slate-400 font-medium text-sm border border-transparent focus:border-[#E5C158] transition"
+                      />
+                    </div>
+
+                    <!-- Cột C: NĂM SINH CỦA BÉ (*) -->
+                    <div class="sm:col-span-4">
+                      <label for="trial-birth-year" class="block text-xs sm:text-sm font-semibold text-[#F8F7F2] mb-1.5">
+                        Năm sinh của bé <span class="text-[#E5C158]">*</span>
+                      </label>
+                      <input
+                        type="number"
+                        id="trial-birth-year"
+                        name="birthYear"
+                        min="2005"
+                        max="2023"
+                        required
+                        placeholder="VD: 2020"
+                        class="w-full px-4 py-3 rounded-xl bg-[#FAF9F5] text-[#1F3B25] placeholder-slate-400 font-medium text-sm border border-transparent focus:border-[#E5C158] transition"
+                      />
+                    </div>
+                  </div>
+
+                  <!-- Hàng 2: Cột D (MỨC ĐỘ HIỂU BIẾT) & Cột E (SỐ ĐIỆN THOẠI PHỤ HUYNH CÓ ZALO) -->
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Cột D: MỨC ĐỘ HIỂU BIẾT VỀ CỜ VUA CỦA BÉ (*) -->
+                    <div>
+                      <label for="trial-chess-level" class="block text-xs sm:text-sm font-semibold text-[#F8F7F2] mb-1.5">
+                        Mức độ hiểu biết về cờ vua của bé <span class="text-[#E5C158]">*</span>
+                      </label>
+                      <select
+                        id="trial-chess-level"
+                        name="chessLevel"
+                        required
+                        class="w-full px-4 py-3 rounded-xl bg-[#FAF9F5] text-[#1F3B25] font-semibold text-sm border border-transparent focus:border-[#E5C158] transition cursor-pointer"
+                      >
+                        <option value="">-- Chọn mức độ hiểu biết --</option>
+                        <option value="Chưa biết chơi cờ vua">Chưa biết chơi cờ vua</option>
+                        <option value="Đã biết luật và cách đi quân cơ bản">Đã biết luật và cách đi quân cơ bản</option>
+                        <option value="Đã có kiến thức nền tảng và biết chơi">Đã có kiến thức nền tảng và biết chơi</option>
+                        <option value="Đã có kinh nghiệm chơi, muốn nâng cao chiến thuật hoặc thi đấu">Đã có kinh nghiệm chơi, muốn nâng cao / thi đấu</option>
+                      </select>
+                    </div>
+
+                    <!-- Cột E: SỐ ĐIỆN THOẠI CỦA PHỤ HUYNH (lưu ý có Zalo) (*) -->
+                    <div>
+                      <label for="trial-phone" class="block text-xs sm:text-sm font-semibold text-[#F8F7F2] mb-1.5">
+                        Số điện thoại của phụ huynh (có Zalo) <span class="text-[#E5C158]">*</span>
+                      </label>
+                      <input
+                        type="tel"
+                        id="trial-phone"
+                        name="parentPhone"
+                        required
+                        placeholder="VD: 0912 345 678"
+                        class="w-full px-4 py-3 rounded-xl bg-[#FAF9F5] text-[#1F3B25] placeholder-slate-400 font-medium text-sm border border-transparent focus:border-[#E5C158] transition"
+                      />
+                    </div>
+                  </div>
+
+                  <!-- Cột J: MỤC TIÊU HỌC CỜ VUA CỦA BÉ (giải trí, phát triển tư duy, thi đấu...) -->
+                  <div>
+                    <label for="trial-learning-goal" class="block text-xs sm:text-sm font-semibold text-[#F8F7F2] mb-1.5">
+                      Mục tiêu học cờ vua của bé (giải trí, phát triển tư duy, thi đấu...)
+                    </label>
+                    <input
+                      type="text"
+                      id="trial-learning-goal"
+                      name="learningGoal"
+                      list="learning-goal-suggestions"
+                      placeholder="Chọn hoặc nhập mục tiêu (VD: Phát triển tư duy logic, rèn sự tập trung...)"
+                      class="w-full px-4 py-3 rounded-xl bg-[#FAF9F5] text-[#1F3B25] placeholder-slate-400 font-medium text-sm border border-transparent focus:border-[#E5C158] transition"
+                    />
+                    <datalist id="learning-goal-suggestions">
+                      <option value="Giải trí lành mạnh, giảm phụ thuộc thiết bị điện tử"></option>
+                      <option value="Phát triển tư duy logic, rèn sự tập trung và tính kiên nhẫn"></option>
+                      <option value="Vừa phát triển tư duy vừa định hướng tham gia giải đấu"></option>
+                      <option value="Nâng cao chiến thuật chuyên sâu và rèn bản lĩnh thi đấu giải"></option>
+                    </datalist>
+                  </div>
+
+                  <!-- Cột G: TÌNH HÌNH CỦA BÉ (khả năng tiếp thu, tập trung, tính cách,...) -->
+                  <div>
+                    <label for="trial-child-status" class="block text-xs sm:text-sm font-semibold text-[#F8F7F2] mb-1.5">
+                      Tình hình của bé (khả năng tiếp thu, tập trung, tính cách,...)
+                    </label>
+                    <textarea
+                      id="trial-child-status"
+                      name="childStatus"
+                      rows="2"
+                      placeholder="VD: Bé tiếp thu nhanh nhưng đôi khi còn vội vàng, cần rèn thêm sự kiên nhẫn... (Để trống nếu không có)"
+                      class="w-full px-4 py-2.5 rounded-xl bg-[#FAF9F5] text-[#1F3B25] placeholder-slate-400 font-medium text-sm border border-transparent focus:border-[#E5C158] transition"
+                    ></textarea>
+                  </div>
+
+                  <!-- Cột F: PHỤ HUYNH CÓ LƯU Ý GÌ VỀ BÉ MÀ TRUNG TÂM CẦN BIẾT KHÔNG -->
+                  <div>
+                    <label for="trial-parent-notes" class="block text-xs sm:text-sm font-semibold text-[#F8F7F2] mb-1.5">
+                      Phụ huynh có lưu ý gì về bé mà trung tâm cần biết không?
+                    </label>
+                    <textarea
+                      id="trial-parent-notes"
+                      name="parentNotes"
+                      rows="2"
+                      placeholder="VD: Lưu ý riêng về bé hoặc khung giờ học thử mong muốn... (Để trống nếu không có)"
+                      class="w-full px-4 py-2.5 rounded-xl bg-[#FAF9F5] text-[#1F3B25] placeholder-slate-400 font-medium text-sm border border-transparent focus:border-[#E5C158] transition"
+                    ></textarea>
+                  </div>
+
+                  <!-- Cột H: PHỤ HUYNH CÓ THẮC MẮC CÓ THỂ ĐẶT CÂU HỎI ĐỂ TRUNG TÂM CÓ THỂ GIẢI ĐÁP -->
+                  <div>
+                    <label for="trial-parent-questions" class="block text-xs sm:text-sm font-semibold text-[#F8F7F2] mb-1.5">
+                      Phụ huynh có thắc mắc có thể đặt câu hỏi để trung tâm giải đáp
+                    </label>
+                    <textarea
+                      id="trial-parent-questions"
+                      name="parentQuestions"
+                      rows="2"
+                      placeholder="VD: Cho mình hỏi lịch học thử cuối tuần này và lộ trình học phù hợp? (Để trống nếu không có)"
+                      class="w-full px-4 py-2.5 rounded-xl bg-[#FAF9F5] text-[#1F3B25] placeholder-slate-400 font-medium text-sm border border-transparent focus:border-[#E5C158] transition"
+                    ></textarea>
+                  </div>
+
+                  <!-- Cột I: PHỤ HUYNH KIỂM TRA KỸ THÔNG TIN TRƯỚC KHI GỬI (Nút tick xác nhận) (*) -->
+                  <div>
+                    <label
+                      for="trial-confirmed"
+                      class="flex items-start gap-3 p-3.5 rounded-xl bg-white/8 hover:bg-white/12 border border-[#E5C158]/40 cursor-pointer transition"
+                    >
+                      <input
+                        type="checkbox"
+                        id="trial-confirmed"
+                        name="confirmed"
+                        value="Đã kiểm tra và xác nhận"
+                        required
+                        class="w-5 h-5 mt-0.5 accent-[#E5C158] rounded cursor-pointer shrink-0"
+                      />
+                      <span class="text-xs sm:text-sm font-semibold text-[#F8F7F2] leading-snug">
+                        Phụ huynh kiểm tra kỹ thông tin trước khi gửi <span class="text-[#E5C158]">*</span>
+                      </span>
+                    </label>
+                  </div>
+
+                  <!-- Nút Gửi đăng ký màu Đỏ cam ấm #D95D43 (Hover sang #B84230) -->
+                  <button
+                    type="submit"
+                    id="trial-submit-btn"
+                    class="w-full py-4 px-6 rounded-xl bg-[#D95D43] hover:bg-[#B84230] disabled:opacity-60 text-[#F8F7F2] font-bold font-heading text-base sm:text-lg tracking-wide shadow-md shadow-black/20 border border-white/15 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2.5 cursor-pointer"
+                  >
+                    <i data-lucide="send" class="w-5 h-5 text-[#F3E3B0]"></i>
+                    <span id="trial-submit-label">Gửi đăng ký học thử miễn phí</span>
+                  </button>
+                </form>
+
+                <!-- Thông báo Xác nhận thân thiện khi bấm gửi thành công -->
+                <div id="trial-form-success" class="hidden text-center space-y-5 py-4">
+                  <div class="w-16 h-16 rounded-2xl bg-[#68B678] text-[#1F3B25] flex items-center justify-center mx-auto shadow-md">
+                    <i data-lucide="check-check" class="w-9 h-9"></i>
+                  </div>
+
+                  <div class="space-y-2">
+                    <span class="px-3 py-1 rounded-full bg-[#E5C158] text-[#1F3B25] text-xs font-bold uppercase">
+                      Đăng ký thành công
+                    </span>
+                    <h4 class="text-2xl font-bold font-heading text-[#F8F7F2]">
+                      Cảm ơn phụ huynh đã đăng ký tại Bright Chess!
+                    </h4>
+                    <p class="text-xs sm:text-sm text-[#E3EAE4] max-w-lg mx-auto">
+                      Bộ phận giáo vụ của trung tâm đã ghi nhận thông tin và sẽ liên hệ lại qua số điện thoại / Zalo trong thời gian sớm nhất.
+                    </p>
+                  </div>
+
+                  <!-- Tóm tắt thông tin đã gửi -->
+                  <div id="trial-success-summary"></div>
+
+                  <div class="p-4 rounded-2xl bg-[#E5C158]/12 border border-[#E5C158]/50 space-y-3">
+                    <p class="text-xs sm:text-sm font-bold text-[#E5C158]">
+                      ⚡ Để được hỗ trợ xếp lịch học thử nhanh trong ngày:
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                      <a
+                        href="https://zalo.me/0352562044"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="w-full sm:w-auto px-6 py-3 rounded-xl bg-[#E5C158] hover:bg-[#EDD074] text-[#1F3B25] font-bold text-sm flex items-center justify-center gap-2 shadow-sm transition"
+                      >
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span>Nhắn tin Zalo trực tiếp (035 256 2044)</span>
+                      </a>
+                      <a
+                        href="tel:0352562044"
+                        class="w-full sm:w-auto px-5 py-3 rounded-xl bg-[#B84230] text-[#F8F7F2] font-bold text-sm flex items-center justify-center gap-2 transition"
+                      >
+                        <i data-lucide="phone-call" class="w-4 h-4"></i>
+                        <span>Gọi Hotline ngay</span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <button
+                    id="trial-form-reset"
+                    type="button"
+                    class="text-xs font-semibold text-[#E3EAE4]/80 hover:text-[#E5C158] underline cursor-pointer"
+                  >
+                    ← Đăng ký thêm cho học viên khác
+                  </button>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         G. TRANG RIÊNG: LIÊN HỆ & BẢN ĐỒ (#lien-he)
+         Chỉ hiển thị khi người dùng ấn chọn "Liên hệ"
+         ====================================================================== -->
+    <section id="lien-he" data-page-section="lien-he" class="hidden py-10 sm:py-16 bg-[#FAF9F5] dark:bg-[#18221B] transition-colors min-h-[75vh]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Thanh điều hướng phụ (Breadcrumb quay lại Trang chủ) -->
+        <div class="mb-8 flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-[#24452B]/10 dark:border-white/10">
+          <a href="#trang-chu" class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#24452B] dark:text-[#E5C158] hover:underline">
+            <i data-lucide="arrow-left" class="w-4 h-4"></i>
+            <span>Quay lại trang chủ</span>
+          </a>
+          <div class="text-xs text-[#5C6F63] dark:text-[#B6C4B9] font-medium">
+            <span>Trang chủ</span>
+            <span class="mx-1.5">/</span>
+            <span class="text-[#1F3B25] dark:text-[#F8F7F2] font-bold">Liên hệ &amp; Bản đồ</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch reveal-on-scroll">
+
+          <!-- Cột Trái (6 cột): Thông tin Liên hệ chính thức -->
+          <div class="lg:col-span-6 academy-card p-6 sm:p-8 flex flex-col justify-between">
+            <div class="space-y-6">
+              <div>
+                <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#24452B] text-[#E5C158] font-bold text-xs uppercase tracking-wider">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+                  <span>Thông tin liên hệ chính thức</span>
+                </span>
+                <h2 class="type-h2 font-extrabold font-heading text-[#1F3B25] dark:text-[#F8F7F2] mt-2">
+                  Trung tâm Cờ vua Bright Chess
+                </h2>
+                <p class="text-sm text-[#5C6F63] dark:text-[#B6C4B9] mt-1">
+                  Hân hạnh đón tiếp quý phụ huynh và học viên đến tham quan, kiểm tra trình độ và học thử miễn phí!
+                </p>
+              </div>
+
+              <div class="space-y-4">
+                <!-- Địa chỉ -->
+                <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-[#F3F1EA] dark:bg-[#141D17]">
+                  <span class="w-10 h-10 rounded-xl bg-[#24452B] text-[#E5C158] flex items-center justify-center shrink-0 mt-0.5">
+                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                  </span>
+                  <div class="text-sm">
+                    <strong class="block font-bold text-[#1F3B25] dark:text-[#E5C158]">Địa chỉ trung tâm:</strong>
+                    <span class="text-[#34463B] dark:text-[#E3EAE4]">
+                      945/31/4 đường Lê Khả Phiêu, Phường An Lạc, TP. Hồ Chí Minh, Việt Nam
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Hotline / Zalo -->
+                <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-[#F3F1EA] dark:bg-[#141D17]">
+                  <span class="w-10 h-10 rounded-xl bg-[#B84230] text-[#F8F7F2] flex items-center justify-center shrink-0 mt-0.5">
+                    <i data-lucide="phone-call" class="w-5 h-5"></i>
+                  </span>
+                  <div class="text-sm">
+                    <strong class="block font-bold text-[#1F3B25] dark:text-[#E5C158]">Hotline / Zalo tư vấn nhanh:</strong>
+                    <div class="flex flex-wrap items-center gap-3 mt-1">
+                      <a href="tel:0352562044" class="text-base font-extrabold text-[#B84230] dark:text-[#E5C158] hover:underline">
+                        035 256 2044 (Gọi ngay)
+                      </a>
+                      <span>•</span>
+                      <a href="https://zalo.me/0352562044" target="_blank" rel="noopener noreferrer" class="font-bold text-[#24452B] dark:text-[#68B678] hover:underline">
+                        Mở chat Zalo →
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-[#F3F1EA] dark:bg-[#141D17]">
+                  <span class="w-10 h-10 rounded-xl bg-[#D95D43] text-[#F8F7F2] flex items-center justify-center shrink-0 mt-0.5">
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                  </span>
+                  <div class="text-sm">
+                    <strong class="block font-bold text-[#1F3B25] dark:text-[#E5C158]">Email chính thức:</strong>
+                    <a href="mailto:brightchessbtv250805@gmail.com" class="text-[#34463B] dark:text-[#E3EAE4] hover:text-[#D95D43] font-medium break-all">
+                      brightchessbtv250805@gmail.com
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Giờ hoạt động -->
+                <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-[#F3F1EA] dark:bg-[#141D17]">
+                  <span class="w-10 h-10 rounded-xl bg-[#3D7A49]/15 text-[#24452B] dark:text-[#68B678] flex items-center justify-center shrink-0 mt-0.5">
+                    <i data-lucide="clock-4" class="w-5 h-5"></i>
+                  </span>
+                  <div class="text-sm">
+                    <strong class="block font-bold text-[#1F3B25] dark:text-[#E5C158]">Giờ hoạt động:</strong>
+                    <span class="text-[#34463B] dark:text-[#E3EAE4]">
+                      Thứ 2 – Chủ Nhật (08:00 – 20:00), các ca học cuối tuần cố định vào Thứ 7 &amp; Chủ Nhật.
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Các nút Liên kết Mạng xã hội & Bản đồ -->
+            <div class="mt-6 pt-5 border-t border-[#24452B]/10 dark:border-white/10">
+              <span class="block text-xs font-bold uppercase tracking-wider text-[#5C6F63] dark:text-[#B6C4B9] mb-3">
+                Kết nối với Bright Chess trên mạng xã hội &amp; bản đồ:
+              </span>
+              <div class="flex flex-wrap items-center gap-3">
+                <!-- Nút Chỉ đường Google Maps -->
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=945/31/4+Lê+Khả+Phiêu,+An+Lạc,+Hồ+Chí+Minh"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#24452B] hover:bg-[#1B3520] text-[#E5C158] font-bold text-xs sm:text-sm shadow-sm transition"
+                >
+                  <i data-lucide="navigation" class="w-4 h-4"></i>
+                  <span>Chỉ đường Google Maps</span>
+                </a>
+
+                <!-- Facebook Fanpage -->
+                <a
+                  href="https://www.facebook.com/BrightChess"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#2B5B9E] hover:bg-[#234B82] text-[#F8F7F2] font-bold text-xs sm:text-sm shadow-sm transition"
+                >
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/>
+                  </svg>
+                  <span>Facebook Fanpage</span>
+                </a>
+
+                <!-- TikTok Official -->
+                <a
+                  href="https://www.tiktok.com/@bright.chess"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#202E24] hover:bg-[#2C3E31] text-[#F8F7F2] border border-white/12 font-bold text-xs sm:text-sm shadow-sm transition"
+                >
+                  <svg class="w-4 h-4 fill-current text-[#E5C158]" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                  </svg>
+                  <span>TikTok @bright.chess</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cột Phải (6 cột): Bản đồ Google Maps Trực quan -->
+          <div class="lg:col-span-6 academy-card overflow-hidden flex flex-col justify-between">
+            <div class="p-4 sm:p-5 bg-[#24452B] text-[#F8F7F2] flex items-center justify-between gap-3">
+              <div class="flex items-center gap-2.5">
+                <i data-lucide="map" class="w-5 h-5 text-[#E5C158]"></i>
+                <span class="font-bold text-sm">Bản đồ vị trí Trung tâm Bright Chess</span>
+              </div>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=945/31/4+Lê+Khả+Phiêu,+An+Lạc,+Hồ+Chí+Minh"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-3 py-1 rounded-lg bg-[#E5C158] text-[#1F3B25] font-bold text-xs hover:bg-[#EDD074] transition shrink-0"
+              >
+                Mở ứng dụng Maps ↗
+              </a>
+            </div>
+
+            <div class="relative w-full h-80 sm:h-full min-h-[340px] bg-[#F3F1EA] dark:bg-[#141D17]">
+              <iframe
+                title="Bản đồ Trung tâm Cờ vua Bright Chess - 945/31/4 Lê Khả Phiêu, Phường An Lạc, TP. Hồ Chí Minh"
+                src="https://www.google.com/maps?q=945/31/4+L%C3%AA+Kh%E1%BA%A3+Phi%C3%AAu,+An+L%E1%BA%A1c,+H%E1%BB%93+Ch%C3%AD+Minh&output=embed"
+                class="w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            <div class="p-4 bg-[#F3F1EA] dark:bg-[#141D17] border-t border-[#24452B]/10 dark:border-white/10 flex items-center justify-between text-xs">
+              <span class="font-semibold text-[#34463B] dark:text-[#E3EAE4]">
+                📍 945/31/4 đường Lê Khả Phiêu, Phường An Lạc, TP. Hồ Chí Minh
+              </span>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=945/31/4+Lê+Khả+Phiêu,+An+Lạc,+Hồ+Chí+Minh"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-bold text-[#D95D43] dark:text-[#E5C158] hover:underline shrink-0 ml-2"
+              >
+                Chỉ đường →
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       CHÂN TRANG (FOOTER) - Nền #24452B, chữ #F8F7F2 / #E3EAE4 chuẩn tương phản
+       ======================================================================== -->
+  <footer class="chess-footer-bg bg-[#24452B] text-[#F8F7F2] border-t-2 border-[#E5C158]/60">
+    <div class="hidden lg:block absolute right-10 bottom-10 text-8xl text-[#E5C158]/[0.05] select-none pointer-events-none" aria-hidden="true">♚</div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-10 border-b border-white/12">
+
+        <!-- Cột 1 (4 cột): Thương hiệu Bright Chess -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex flex-col items-start gap-2">
+            <img src="assets/LOGO.png" alt="Logo Bright Chess" class="h-14 w-auto object-contain drop-shadow-sm" />
+            <span class="block text-xs font-bold uppercase tracking-wider text-[#E5C158]">
+              THINK BRIGHTER, MOVE BETTER
+            </span>
+          </div>
+          <p class="text-sm text-[#E3EAE4] leading-relaxed">
+            <strong>“MỘT NƯỚC CỜ, VẠN TƯ DUY”</strong>. Học viện cờ vua hiện đại dành cho trẻ từ 4 tuổi trở lên, rèn luyện tư duy logic, khả năng tập trung, tính kiên nhẫn, kỷ luật và bản lĩnh đưa ra quyết định.
+          </p>
+          <div class="flex items-center gap-3 pt-1">
+            <a
+              href="https://www.facebook.com/BrightChess"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook Fanpage Bright Chess"
+              class="w-10 h-10 rounded-xl bg-white/8 hover:bg-[#E5C158] hover:text-[#1F3B25] flex items-center justify-center transition"
+            >
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+            </a>
+            <a
+              href="https://www.tiktok.com/@bright.chess"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TikTok Official Bright Chess"
+              class="w-10 h-10 rounded-xl bg-white/8 hover:bg-[#E5C158] hover:text-[#1F3B25] flex items-center justify-center transition"
+            >
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+            </a>
+            <a
+              href="https://zalo.me/0352562044"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Zalo Bright Chess"
+              class="w-10 h-10 rounded-xl bg-white/8 hover:bg-[#E5C158] hover:text-[#1F3B25] flex items-center justify-center font-bold text-xs transition"
+            >
+              Zalo
+            </a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=945/31/4+Lê+Khả+Phiêu,+An+Lạc,+Hồ+Chí+Minh"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Chỉ đường Google Maps"
+              class="w-10 h-10 rounded-xl bg-white/8 hover:bg-[#E5C158] hover:text-[#1F3B25] flex items-center justify-center transition"
+            >
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Cột 2 (4 cột): Lộ trình đào tạo theo LEVEL -->
+        <div class="lg:col-span-4 space-y-3">
+          <h3 class="text-base font-bold font-heading text-[#E5C158] uppercase tracking-wider">
+            Lộ trình đào tạo theo LEVEL
+          </h3>
+          <ul class="space-y-2 text-sm text-[#E3EAE4]">
+            <li>
+              <a href="#khoa-hoc" class="hover:text-[#E5C158] transition">
+                • <strong>Vỡ lòng:</strong> LEVEL 1 – LEVEL 2 (từ 4 – 6 tuổi)
+              </a>
+            </li>
+            <li>
+              <a href="#khoa-hoc" class="hover:text-[#E5C158] transition">
+                • <strong>Cơ bản:</strong> LEVEL 3 – LEVEL 4
+              </a>
+            </li>
+            <li>
+              <a href="#khoa-hoc" class="hover:text-[#E5C158] transition">
+                • <strong>Trung cấp:</strong> LEVEL 5 – LEVEL 6
+              </a>
+            </li>
+            <li>
+              <a href="#khoa-hoc" class="hover:text-[#E5C158] transition">
+                • <strong>Nâng cao &amp; Thi đấu:</strong> LEVEL 7 – LEVEL 8
+              </a>
+            </li>
+            <li class="pt-1 text-xs text-[#E5C158] font-semibold">
+              ⏱️ Thời lượng: 90 phút/buổi • 02 buổi/tuần (Trực tiếp &amp; Trực tuyến)
+            </li>
+          </ul>
+        </div>
+
+        <!-- Cột 3 (4 cột): Thông tin liên hệ -->
+        <div class="lg:col-span-4 space-y-3">
+          <h3 class="text-base font-bold font-heading text-[#E5C158] uppercase tracking-wider">
+            Thông tin liên hệ
+          </h3>
+          <ul class="space-y-2.5 text-sm text-[#E3EAE4]">
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-[#E5C158] shrink-0 mt-1"></i>
+              <span>945/31/4 đường Lê Khả Phiêu, Phường An Lạc, TP. Hồ Chí Minh, Việt Nam</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="phone" class="w-4 h-4 text-[#E5C158] shrink-0"></i>
+              <a href="tel:0352562044" class="font-bold text-[#F8F7F2] hover:text-[#E5C158]">035 256 2044 (Hotline / Zalo)</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="mail" class="w-4 h-4 text-[#E5C158] shrink-0"></i>
+              <a href="mailto:brightchessbtv250805@gmail.com" class="hover:text-[#E5C158] break-all">brightchessbtv250805@gmail.com</a>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="clock" class="w-4 h-4 text-[#E5C158] shrink-0 mt-1"></i>
+              <span>Thứ 2 – Chủ Nhật (08:00 – 20:00) | Lịch cuối tuần cố định: Thứ 7 &amp; Chủ Nhật</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#E3EAE4]/80">
+        <p><strong>Trung Tâm Cờ Vua Bright Chess</strong></p>
+        <p class="font-semibold text-[#E5C158]">“THINK BRIGHTER, MOVE BETTER – MỘT NƯỚC CỜ, VẠN TƯ DUY”</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       4. THANH CÔNG CỤ NỔI (FLOATING QUICK-ACTION BAR)
+       Thiết kế dạng Dock dọc ngay ngắn, đồng bộ kích thước, màu sắc hài hòa
+       ======================================================================== -->
+  <div
+    class="fixed right-3.5 sm:right-5 bottom-5 z-40 flex flex-col items-center gap-2.5 p-2 rounded-2xl bg-[#1B3520]/90 backdrop-blur-md border border-[#E5C158]/30 shadow-lg"
+    aria-label="Thanh công cụ liên hệ nhanh"
+  >
+    <!-- 1. Nút Gọi Hotline (Đỏ trầm ấm #B84230) -->
+    <a
+      href="tel:0352562044"
+      class="group relative w-11 h-11 rounded-xl bg-[#B84230] hover:bg-[#9E3626] text-[#F8F7F2] border border-white/15 flex items-center justify-center shadow-sm transition-transform hover:scale-105"
+      aria-label="Gọi Hotline tư vấn"
+    >
+      <i data-lucide="phone-call" class="w-5 h-5 animate-phone-shake"></i>
+      <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute right-full mr-3 px-3 py-1.5 rounded-lg bg-[#24452B] text-[#F8F7F2] border border-[#E5C158]/40 text-xs font-semibold whitespace-nowrap shadow-md">
+        Gọi Hotline
+      </span>
+    </a>
+
+    <!-- 2. Nút Chat Zalo -->
+    <a
+      href="https://zalo.me/0352562044"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="group relative w-11 h-11 rounded-xl bg-[#2563EB] hover:bg-[#1D4ED8] text-[#F8F7F2] border border-white/15 flex items-center justify-center font-bold text-xs tracking-tight shadow-sm transition-transform hover:scale-105"
+      aria-label="Chat Zalo tư vấn"
+    >
+      <span>Zalo</span>
+      <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute right-full mr-3 px-3 py-1.5 rounded-lg bg-[#24452B] text-[#F8F7F2] border border-[#E5C158]/40 text-xs font-semibold whitespace-nowrap shadow-md">
+        Chat Zalo
+      </span>
+    </a>
+
+    <!-- 3. Nút Facebook Messenger Fanpage -->
+    <a
+      href="https://www.facebook.com/BrightChess"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="group relative w-11 h-11 rounded-xl bg-[#2B5B9E] hover:bg-[#234B82] text-[#F8F7F2] border border-white/15 flex items-center justify-center shadow-sm transition-transform hover:scale-105"
+      aria-label="Nhắn tin Facebook Fanpage"
+    >
+      <i data-lucide="message-circle" class="w-5 h-5"></i>
+      <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute right-full mr-3 px-3 py-1.5 rounded-lg bg-[#24452B] text-[#F8F7F2] border border-[#E5C158]/40 text-xs font-semibold whitespace-nowrap shadow-md">
+        Facebook Fanpage
+      </span>
+    </a>
+
+    <!-- 4. Nút Chỉ đường Google Maps -->
+    <a
+      href="https://www.google.com/maps/search/?api=1&query=945/31/4+Lê+Khả+Phiêu,+An+Lạc,+Hồ+Chí+Minh"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="group relative w-11 h-11 rounded-xl bg-[#24452B] hover:bg-[#2E5737] text-[#E5C158] border border-[#E5C158]/45 flex items-center justify-center shadow-sm transition-transform hover:scale-105"
+      aria-label="Chỉ đường Google Maps"
+    >
+      <i data-lucide="map-pin" class="w-5 h-5"></i>
+      <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute right-full mr-3 px-3 py-1.5 rounded-lg bg-[#24452B] text-[#F8F7F2] border border-[#E5C158]/40 text-xs font-semibold whitespace-nowrap shadow-md">
+        Chỉ đường Google Maps
+      </span>
+    </a>
+  </div>
+
+  <!-- ========================================================================
+       MODAL ĐỌC CHI TIẾT BÀI VIẾT TIN TỨC & SỰ KIỆN (Giữ nguyên cho tính năng Tin tức)
+       ======================================================================== -->
+  <div
+    id="news-reader-modal"
+    class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="news-modal-title"
+  >
+    <div class="bg-[#FAF9F5] dark:bg-[#202E24] border border-[#E5C158]/50 rounded-3xl max-w-2xl w-full max-h-[85vh] overflow-y-auto shadow-xl p-6 sm:p-8">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-[#24452B]/12 dark:border-white/12">
+        <div>
+          <span id="news-modal-meta" class="text-xs font-bold uppercase tracking-wider text-[#D95D43] dark:text-[#E5C158]"></span>
+          <h3 id="news-modal-title" class="text-xl sm:text-2xl font-bold font-heading text-[#1F3B25] dark:text-[#F8F7F2] mt-1"></h3>
+        </div>
+        <button
+          type="button"
+          data-close-news-modal
+          class="p-2 rounded-xl bg-[#24452B]/10 dark:bg-white/10 text-[#1F3B25] dark:text-[#F8F7F2] hover:bg-[#B84230] hover:text-white transition cursor-pointer"
+          aria-label="Đóng bài viết"
+        >
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div id="news-modal-body" class="py-5 text-sm sm:text-base text-[#34463B] dark:text-[#E3EAE4] leading-relaxed"></div>
+
+      <div class="pt-4 border-t border-[#24452B]/12 dark:border-white/12 flex flex-wrap items-center justify-between gap-3">
+        <a
+          href="#dang-ky"
+          data-close-news-modal
+          class="px-5 py-2.5 rounded-xl bg-[#D95D43] hover:bg-[#B84230] text-[#F8F7F2] font-bold text-xs sm:text-sm transition"
+        >
+          🎁 Đăng ký học thử miễn phí
+        </a>
+        <button
+          type="button"
+          data-close-news-modal
+          class="px-4 py-2.5 rounded-xl border border-[#24452B]/20 dark:border-white/20 text-xs sm:text-sm font-semibold cursor-pointer"
+        >
+          Đóng cửa sổ
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/christmas/wish-service.js"></script>
+  <script src="js/christmas/snow-effect.js"></script>
+  <script src="js/christmas/santa-claus.js"></script>
+  <script src="js/christmas/snowman.js"></script>
+  <script src="js/christmas/wish-ornament.js"></script>
+  <script src="js/christmas/christmas-tree.js"></script>
+  <script src="js/christmas/wish-modal.js"></script>
+  <script src="js/christmas/christmas-music.js"></script>
+  <script src="js/seasonal-theme.js"></script>
+</body>
+</html>

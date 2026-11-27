@@ -1,0 +1,459 @@
+/* ==========================================================================
+   TRUNG TÂM CỜ VUA BRIGHT CHESS - REFINED ACADEMY DESIGN SYSTEM
+   Phong cách: Học viện Đào tạo Tư duy Uy tín - Dịu mắt, Chiều sâu & Tinh tế
+   ========================================================================== */
+
+:root {
+  /* Nền Trắng ngà & Trắng mềm (Warm Ivory & Alabaster) */
+  --bg-primary: #FAF9F5;
+  --bg-secondary: #F3F1EA;
+  --bg-tertiary: #EFECE4;
+  --surface-card: #FFFFFF;
+  --surface-border: rgba(36, 69, 43, 0.09);
+
+  /* Xanh rừng trầm tự nhiên, có chiều sâu (#24452B) */
+  --brand-green: #24452B;
+  --brand-green-dark: #1E3A24;
+  --brand-green-deep: #182F1D;
+
+  /* Bảng màu điểm nhấn dịu mắt & cao cấp */
+  --accent-gold: #E5C158;       /* Vàng ấm / Vàng kim dịu */
+  --accent-gold-soft: #F3E3B0;
+  --accent-orange: #D95D43;     /* Đỏ cam ấm tinh tế */
+  --accent-red: #B84230;        /* Đỏ trầm ấm */
+  --accent-sage: #68B678;       /* Xanh lá dịu đồng bộ (thay xanh neon) */
+  --accent-emerald: #3D7A49;
+
+  /* Màu văn bản hài hòa, dễ đọc */
+  --text-heading: #1F3B25;
+  --text-body: #34463B;
+  --text-muted: #5C6F63;
+  --text-on-green: #F8F7F2;
+  --text-on-green-muted: #E3EAE4;
+
+  /* ========================================================================
+     TYPOGRAPHY DESIGN TOKENS (Hệ thống chữ chuẩn hóa Responsive)
+     ======================================================================== */
+  --fs-h1: clamp(34px, 4.4vw, 56px);
+  --fs-h2: clamp(26px, 2.75vw, 40px);
+  --fs-h3: clamp(18.5px, 1.6vw, 22px);
+  --fs-body: 17px;
+  --fs-card-desc: clamp(15px, 1.1vw, 16px);
+  --fs-nav-desktop: 15.5px;
+  --fs-nav-mobile: 16.5px;
+  --fs-caption: 14px;
+  --fs-button: clamp(16px, 1.1vw, 17px);
+
+  --lh-heading: 1.25;
+  --lh-body: 1.65;
+  --lh-card-desc: 1.58;
+}
+
+@media (max-width: 639px) {
+  :root {
+    --fs-caption: 14.5px;
+  }
+}
+
+/* Chế độ Tối (Dark Mode) - Dịu mắt, chiều sâu tự nhiên, không tối nặng */
+html.dark {
+  --bg-primary: #18221B;
+  --bg-secondary: #141D17;
+  --bg-tertiary: #1B271F;
+  --surface-card: #202E24;
+  --surface-border: rgba(229, 193, 88, 0.14);
+  --text-heading: #F8F7F2;
+  --text-body: #E3EAE4;
+  --text-muted: #B6C4B9;
+}
+
+/* Typography & Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+  font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Căn chỉnh tỷ lệ tổng thể Desktop ở mức zoom 100% hiển thị vừa vặn, thoáng đãng tương đương bố cục thu gọn 80% */
+@media (min-width: 1024px) {
+  html {
+    font-size: 13px;
+    scroll-padding-top: 68px;
+  }
+
+  :root {
+    --fs-h1: clamp(34px, 3.2vw, 45px);
+    --fs-h2: clamp(24px, 2.2vw, 32px);
+    --fs-h3: clamp(16px, 1.25vw, 18px);
+    --fs-body: 15px;
+    --fs-card-desc: clamp(13px, 0.95vw, 14px);
+    --fs-nav-desktop: 14px;
+    --fs-caption: 12px;
+    --fs-button: 14px;
+  }
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: 'Plus Jakarta Sans', 'Montserrat', sans-serif;
+  letter-spacing: -0.015em;
+  line-height: var(--lh-heading);
+}
+
+/* ==========================================================================
+   HỆ THỐNG TYPOGRAPHY TẬP TRUNG (TOKEN-BASED)
+   ========================================================================== */
+body .type-h1 {
+  font-size: var(--fs-h1);
+  line-height: 1.2;
+}
+
+body .hero-sub-slogan {
+  font-size: clamp(22px, 2.5vw, 32px);
+  line-height: 1.22;
+}
+
+body .type-h2 {
+  font-size: var(--fs-h2);
+  line-height: var(--lh-heading);
+}
+
+/* Giữ tiêu đề lộ trình hiển thị gọn 1 hàng trên màn hình Desktop */
+body .type-h2-single {
+  font-size: clamp(22px, 2vw, 29px);
+  line-height: var(--lh-heading);
+}
+
+body .type-h3 {
+  font-size: var(--fs-h3);
+  line-height: var(--lh-heading);
+}
+
+body .type-body {
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+}
+
+body .type-card-desc {
+  font-size: var(--fs-card-desc);
+  line-height: var(--lh-card-desc);
+}
+
+body .type-caption {
+  font-size: var(--fs-caption);
+  line-height: 1.45;
+}
+
+body .type-btn {
+  font-size: var(--fs-button);
+  line-height: 1.35;
+}
+
+/* Navigation Desktop (14px) & Mobile (15-16px) */
+header nav .desktop-nav-link {
+  font-size: var(--fs-nav-desktop);
+}
+
+#mobile-menu a {
+  font-size: var(--fs-nav-mobile);
+}
+
+/* Chuẩn hóa kích thước tối thiểu cho nội dung mô tả trong thẻ & chú thích */
+.academy-card h4,
+.academy-card h3 {
+  font-size: var(--fs-h3);
+  line-height: var(--lh-heading);
+}
+
+.academy-card p {
+  font-size: var(--fs-card-desc);
+  line-height: var(--lh-card-desc);
+}
+
+footer h3 {
+  font-size: var(--fs-h3);
+  line-height: var(--lh-heading);
+}
+
+footer p,
+footer li,
+footer a {
+  font-size: var(--fs-card-desc);
+  line-height: var(--lh-card-desc);
+}
+
+/* Nâng kích thước chữ quá nhỏ (10px-12px) lên chuẩn Caption (13px-13.5px) */
+body .text-xs,
+body .text-\[11px\],
+body .text-\[10px\] {
+  font-size: var(--fs-caption);
+  line-height: 1.45;
+}
+
+/* Nâng nhẹ cỡ chữ đoạn văn text-sm để đồng đều, cân đối */
+body p.text-sm,
+body li.text-sm {
+  font-size: var(--fs-card-desc);
+  line-height: var(--lh-card-desc);
+}
+
+/* Đảm bảo văn bản nội dung (body) trên Mobile luôn rõ ràng */
+@media (max-width: 639px) {
+  body p.text-sm,
+  body li.text-sm {
+    font-size: 16px;
+    line-height: var(--lh-body);
+  }
+}
+
+/* Đảm bảo input/select/textarea luôn >= 16px để dễ đọc & tránh zoom trên iOS */
+body input,
+body select,
+body textarea {
+  font-size: var(--fs-body);
+  line-height: 1.5;
+}
+
+/* Đảm bảo nút CTA chính luôn đạt 15px-16px */
+body a[href="#dang-ky"],
+body button[type="submit"] {
+  font-size: var(--fs-button);
+  line-height: 1.35;
+}
+
+/* Thanh cuộn tinh tế */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #1C3622;
+}
+::-webkit-scrollbar-thumb {
+  background: #355E3D;
+  border-radius: 9999px;
+  border: 2px solid #1C3622;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E5C158;
+}
+
+/* Nền Hero: Xanh rừng trầm có chiều sâu, ánh sáng dịu & bàn cờ mờ tinh tế */
+.hero-chess-bg {
+  background-color: #24452B;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(229, 193, 88, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 75%, rgba(217, 93, 67, 0.06) 0%, transparent 50%),
+    linear-gradient(160deg, #274A2E 0%, #214027 55%, #1B3520 100%);
+  position: relative;
+}
+
+.chess-grid-3d {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  perspective: 1000px;
+}
+
+/* Họa tiết bàn cờ giảm tương phản, nhẹ nhàng, không gây phân tán sự chú ý */
+.chess-grid-plane {
+  position: absolute;
+  width: 160%;
+  height: 140%;
+  left: -30%;
+  bottom: -45%;
+  background-image:
+    linear-gradient(45deg, rgba(255, 255, 255, 0.022) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(255, 255, 255, 0.022) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(255, 255, 255, 0.022) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(255, 255, 255, 0.022) 75%);
+  background-size: 104px 104px;
+  background-position: 0 0, 0 52px, 52px -52px, -52px 0;
+  transform: rotateX(62deg) rotateZ(-10deg);
+  mask-image: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.65) 5%, transparent 68%);
+  -webkit-mask-image: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.65) 5%, transparent 68%);
+}
+
+/* Thẻ Học viện (Academy Cards): Bóng đổ mềm mại, không viền neon */
+.academy-card {
+  border-radius: 16px;
+  background-color: var(--surface-card);
+  border: 1px solid var(--surface-border);
+  box-shadow: 0 6px 22px -6px rgba(28, 54, 34, 0.055), 0 2px 6px -2px rgba(28, 54, 34, 0.03);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.28s ease;
+}
+
+.academy-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px -8px rgba(28, 54, 34, 0.10), 0 4px 10px -2px rgba(28, 54, 34, 0.05);
+  border-color: rgba(229, 193, 88, 0.45);
+}
+
+html.dark .academy-card {
+  box-shadow: 0 8px 24px -8px rgba(10, 18, 12, 0.45);
+}
+
+html.dark .academy-card:hover {
+  border-color: rgba(229, 193, 88, 0.4);
+  box-shadow: 0 12px 28px -8px rgba(10, 18, 12, 0.6);
+}
+
+/* Chuyển động nhẹ nhàng cho họa tiết trang trí */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes floatReverse {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 7s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: floatReverse 8s ease-in-out infinite;
+}
+
+/* Hiệu ứng rung nhẹ lịch sự cho nút Gọi Hotline */
+@keyframes phoneRing {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  12%, 28% {
+    transform: rotate(-8deg);
+  }
+  20%, 36% {
+    transform: rotate(8deg);
+  }
+  45% {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-phone-shake {
+  animation: phoneRing 3.5s ease-in-out infinite;
+}
+
+/* Lộ trình học tập (Interactive Roadmap Stepper) */
+.stage-tab-btn {
+  transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.stage-tab-btn.active {
+  background-color: #24452B;
+  color: #F8F7F2;
+  border-color: #E5C158;
+  box-shadow: 0 8px 20px -6px rgba(36, 69, 43, 0.22);
+  transform: translateY(-2px);
+}
+
+html.dark .stage-tab-btn.active {
+  background-color: #24452B;
+  border-color: #E5C158;
+  box-shadow: 0 8px 20px -6px rgba(0, 0, 0, 0.4);
+}
+
+.level-node-btn {
+  transition: all 0.22s ease;
+}
+
+.level-node-btn.active {
+  background-color: #E5C158;
+  color: #1F3B25;
+  border-color: #24452B;
+  transform: scale(1.04);
+  font-weight: 800;
+  box-shadow: 0 4px 12px rgba(229, 193, 88, 0.3);
+}
+
+.level-node-btn.in-active-stage:not(.active) {
+  border-color: rgba(61, 122, 73, 0.45);
+  background-color: rgba(61, 122, 73, 0.08);
+}
+
+/* Hiệu ứng xuất hiện khi cuộn trang */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-on-scroll.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* WCAG Accessible Focus Ring */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #E5C158;
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   HỌA TIẾT NỀN CỜ VUA TINH TẾ CHO CÁC TRANG & PHÂN KHU
+   Giữ độ tương phản nhẹ nhàng, dịu mắt, tăng chiều sâu học viện cờ vua
+   ========================================================================== */
+.chess-section-bg {
+  position: relative;
+  overflow: hidden;
+  background-image:
+    radial-gradient(circle at 8% 12%, rgba(229, 193, 88, 0.065) 0%, transparent 42%),
+    radial-gradient(circle at 92% 88%, rgba(36, 69, 43, 0.05) 0%, transparent 45%),
+    linear-gradient(45deg, rgba(36, 69, 43, 0.018) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(36, 69, 43, 0.018) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(36, 69, 43, 0.018) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(36, 69, 43, 0.018) 75%);
+  background-size: 100% 100%, 100% 100%, 96px 96px, 96px 96px, 96px 96px, 96px 96px;
+  background-position: 0 0, 0 0, 0 0, 0 48px, 48px -48px, -48px 0;
+}
+
+html.dark .chess-section-bg {
+  background-image:
+    radial-gradient(circle at 8% 12%, rgba(229, 193, 88, 0.05) 0%, transparent 42%),
+    radial-gradient(circle at 92% 88%, rgba(104, 182, 120, 0.04) 0%, transparent 45%),
+    linear-gradient(45deg, rgba(255, 255, 255, 0.014) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(255, 255, 255, 0.014) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(255, 255, 255, 0.014) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(255, 255, 255, 0.014) 75%);
+  background-size: 100% 100%, 100% 100%, 96px 96px, 96px 96px, 96px 96px, 96px 96px;
+  background-position: 0 0, 0 0, 0 0, 0 48px, 48px -48px, -48px 0;
+}
+
+.chess-footer-bg {
+  position: relative;
+  overflow: hidden;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(229, 193, 88, 0.07) 0%, transparent 45%),
+    linear-gradient(45deg, rgba(255, 255, 255, 0.015) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(255, 255, 255, 0.015) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(255, 255, 255, 0.015) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(255, 255, 255, 0.015) 75%);
+  background-size: 100% 100%, 84px 84px, 84px 84px, 84px 84px, 84px 84px;
+  background-position: 0 0, 0 0, 0 42px, 42px -42px, -42px 0;
+}
