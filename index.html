@@ -45,7 +45,8 @@
 
   <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="css/styles.css?v=5" />
-  <link rel="stylesheet" href="css/seasonal-theme.css?v=7" />
+  <link rel="stylesheet" href="css/coaches.css?v=1" />
+  <link rel="stylesheet" href="css/seasonal-theme.css?v=8" />
 
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
@@ -891,76 +892,72 @@
          D. TRANG RIÊNG: ĐỘI NGŨ HUẤN LUYỆN VIÊN (#huan-luyen-vien)
          Chỉ hiển thị khi người dùng ấn chọn "Huấn luyện viên"
          ====================================================================== -->
-    <section id="huan-luyen-vien" data-page-section="huan-luyen-vien" class="hidden chess-section-bg py-10 sm:py-16 bg-[#F3F1EA] dark:bg-[#141D17] transition-colors min-h-[75vh]">
+    <section id="huan-luyen-vien" data-page-section="huan-luyen-vien" class="hidden chess-section-bg py-10 sm:py-16 transition-colors min-h-[75vh]">
       <!-- Họa tiết quân cờ trang trí nền tinh tế -->
-      <div class="hidden lg:block absolute top-16 right-12 text-8xl text-[#24452B]/[0.045] dark:text-[#E5C158]/[0.05] select-none pointer-events-none animate-float-slow" aria-hidden="true">♔</div>
-      <div class="hidden lg:block absolute bottom-20 left-10 text-7xl text-[#24452B]/[0.04] dark:text-white/[0.04] select-none pointer-events-none animate-float-reverse" aria-hidden="true">♙</div>
-      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="hidden lg:block absolute top-16 right-12 text-8xl text-[#214225]/[0.04] dark:text-[#F9D029]/[0.05] select-none pointer-events-none animate-float-slow" aria-hidden="true">♔</div>
+      <div class="hidden lg:block absolute bottom-20 left-10 text-7xl text-[#214225]/[0.035] dark:text-white/[0.04] select-none pointer-events-none animate-float-reverse" aria-hidden="true">♙</div>
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <!-- Thanh điều hướng phụ (Breadcrumb quay lại Trang chủ) -->
-        <div class="mb-8 flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-[#24452B]/10 dark:border-white/10">
-          <a href="#trang-chu" class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#24452B] dark:text-[#E5C158] hover:underline">
-            <i data-lucide="arrow-left" class="w-4 h-4"></i>
+        <div class="mb-8 flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-[#214225]/12 dark:border-white/10">
+          <a href="#trang-chu" class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#214225] dark:text-[#F9D029] hover:underline">
+            <i data-lucide="arrow-left" class="w-4 h-4" aria-hidden="true"></i>
             <span>Quay lại trang chủ</span>
           </a>
           <div class="text-xs text-[#5C6F63] dark:text-[#B6C4B9] font-medium">
             <span>Trang chủ</span>
             <span class="mx-1.5">/</span>
-            <span class="text-[#1F3B25] dark:text-[#F8F7F2] font-bold">Đội ngũ huấn luyện viên</span>
+            <span class="text-[#214225] dark:text-[#F8F9FA] font-bold">Ban Huấn Luyện Bright Chess</span>
           </div>
         </div>
 
-        <div class="text-center max-w-3xl mx-auto mb-12 reveal-on-scroll">
-          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#24452B] text-[#E5C158] font-bold text-xs uppercase tracking-wider mb-3">
-            <i data-lucide="graduation-cap" class="w-4 h-4"></i>
-            <span>Chuyên môn vững vàng &amp; Thực chiến giải đấu</span>
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-10 reveal-on-scroll">
+          <div class="coaches-eyebrow mb-4">
+            <i data-lucide="award" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+            <span>ĐỘI NGŨ GIẢNG DẠY TẬN TÂM</span>
           </div>
 
-          <h2 class="type-h2 font-extrabold font-heading text-[#1F3B25] dark:text-[#F8F7F2]">
-            Đội ngũ huấn luyện viên giàu kinh nghiệm và tận tâm
+          <h2 class="coaches-heading">
+            Ban Huấn Luyện Bright Chess
           </h2>
 
-          <p class="text-base sm:text-lg text-[#34463B] dark:text-[#E3EAE4] mt-3 leading-relaxed">
-            <strong>100% huấn luyện viên tại Bright Chess</strong> có từ <strong>2 – 3 năm kinh nghiệm giảng dạy trẻ em</strong>, từng trực tiếp thi đấu và <strong>đạt thành tích cao tại các giải Cờ vua cấp Tỉnh, Thành phố và Quốc gia</strong>.
+          <p class="coaches-subtitle mt-3">
+            Quy tụ các huấn luyện viên giàu kinh nghiệm sư phạm mầm non – tiểu học cùng bề dày thành tích thi đấu tại các giải cấp Thành phố và Quốc gia.
           </p>
         </div>
 
-        <!-- 3 Tiêu chuẩn Đội ngũ Huấn luyện viên -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10 reveal-on-scroll">
-          <div class="p-4 rounded-2xl bg-white dark:bg-[#202E24] border border-[#24452B]/10 dark:border-white/10 flex items-center gap-3.5">
-            <span class="w-11 h-11 rounded-xl bg-[#24452B] text-[#E5C158] flex items-center justify-center shrink-0 font-bold">
-              <i data-lucide="medal" class="w-5 h-5"></i>
-            </span>
-            <div class="text-xs sm:text-sm">
-              <strong class="block text-[#1F3B25] dark:text-[#F8F7F2] font-bold">Thành tích thi đấu thực tế</strong>
-              <span class="text-[#5C6F63] dark:text-[#B6C4B9]">Đạt giải tại các kỳ thi cấp Tỉnh, Thành phố &amp; Quốc gia</span>
-            </div>
-          </div>
-
-          <div class="p-4 rounded-2xl bg-white dark:bg-[#202E24] border border-[#24452B]/10 dark:border-white/10 flex items-center gap-3.5">
-            <span class="w-11 h-11 rounded-xl bg-[#D95D43] text-[#F8F7F2] flex items-center justify-center shrink-0 font-bold">
-              <i data-lucide="heart-handshake" class="w-5 h-5"></i>
-            </span>
-            <div class="text-xs sm:text-sm">
-              <strong class="block text-[#1F3B25] dark:text-[#F8F7F2] font-bold">2 – 3+ năm kinh nghiệm giảng dạy</strong>
-              <span class="text-[#5C6F63] dark:text-[#B6C4B9]">Thấu hiểu tâm lý trẻ từ 4 tuổi trở lên, truyền cảm hứng học tập</span>
-            </div>
-          </div>
-
-          <div class="p-4 rounded-2xl bg-white dark:bg-[#202E24] border border-[#24452B]/10 dark:border-white/10 flex items-center gap-3.5">
-            <span class="w-11 h-11 rounded-xl bg-[#3D7A49]/15 text-[#24452B] dark:text-[#68B678] flex items-center justify-center shrink-0 font-bold">
-              <i data-lucide="clipboard-check" class="w-5 h-5"></i>
-            </span>
-            <div class="text-xs sm:text-sm">
-              <strong class="block text-[#1F3B25] dark:text-[#F8F7F2] font-bold">Theo dõi tiến độ theo LEVEL</strong>
-              <span class="text-[#5C6F63] dark:text-[#B6C4B9]">Cập nhật nhận xét định kỳ cho phụ huynh sau mỗi LEVEL</span>
-            </div>
+        <!-- Optional Filter Pills -->
+        <div class="coaches-filter-scroll mb-8 reveal-on-scroll">
+          <div id="coaches-filter-bar" class="coaches-filter-bar" role="tablist" aria-label="Bộ lọc đội ngũ huấn luyện viên">
+            <!-- Được render bởi js/coaches.js -->
           </div>
         </div>
 
-        <!-- Grid 4 Thẻ Hồ sơ Huấn luyện viên (Coach Cards) -->
-        <div id="coaches-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 reveal-on-scroll">
-          <!-- Được render bởi js/app.js -->
+        <!-- Grid 2x2 Bento Profile Huấn luyện viên (Coach Cards) -->
+        <div id="coaches-grid" class="coaches-bento-grid reveal-on-scroll">
+          <!-- Được render bởi js/coaches.js -->
+        </div>
+
+        <!-- Bottom CTA Banner -->
+        <div class="coaches-cta-banner reveal-on-scroll">
+          <div class="coaches-cta-watermark" aria-hidden="true">♞</div>
+          <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="max-w-2xl space-y-2.5">
+              <h3 class="text-xl sm:text-2xl font-extrabold font-heading text-white leading-snug">
+                Ba mẹ muốn tìm huấn luyện viên phù hợp nhất với độ tuổi và tính cách của bé?
+              </h3>
+              <p class="text-sm sm:text-base text-[#E8EFE8]/90 leading-relaxed">
+                Bright Chess đồng hành cùng ba mẹ trong việc lựa chọn lộ trình và huấn luyện viên phù hợp với năng lực của từng học viên.
+              </p>
+            </div>
+            <div class="shrink-0">
+              <a href="#dang-ky" class="coaches-cta-btn">
+                <span>Đăng ký Kiểm tra Trình độ 1-1 Miễn phí</span>
+                <i data-lucide="arrow-right" class="w-5 h-5 shrink-0" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
         </div>
 
       </div>
@@ -1851,7 +1848,8 @@
 
   <!-- Scripts -->
   <script src="js/data.js"></script>
-  <script src="js/app.js?v=2"></script>
+  <script src="js/coaches.js?v=1"></script>
+  <script src="js/app.js?v=3"></script>
   <script src="js/christmas/wish-service.js"></script>
   <script src="js/christmas/snow-effect.js"></script>
   <script src="js/christmas/santa-claus.js"></script>

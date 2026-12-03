@@ -1024,78 +1024,10 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   /* ------------------------------------------------------------------------
-     7. RENDER ĐỘI NGŨ HUẤN LUYỆN VIÊN (COACHES)
+     7. RENDER ĐỘI NGŨ HUẤN LUYỆN VIÊN (COACHES MODULE)
      ------------------------------------------------------------------------ */
-  const coachesGrid = document.getElementById("coaches-grid");
-  if (coachesGrid && data.coaches) {
-    coachesGrid.innerHTML = data.coaches
-      .map((coach) => {
-        return `
-          <article class="academy-card overflow-hidden flex flex-col justify-between">
-            <div>
-              <!-- Header Banner #24452B -->
-              <div class="relative bg-gradient-to-br from-[#274A2E] via-[#224128] to-[#1B3520] p-6 text-[#F8F7F2]">
-                <div class="flex items-center gap-4">
-                  <!-- Avatar Minh họa HLV -->
-                  <div class="relative w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-[#1B3520] border border-[#E5C158]/70 flex flex-col items-center justify-center shrink-0 shadow-md">
-                    <span class="text-xl sm:text-2xl font-extrabold font-heading text-[#E5C158]">${
-                      coach.avatarInitials
-                    }</span>
-                    <span class="text-[9px] uppercase tracking-wider px-1.5 py-0.5 rounded bg-[#24452B] text-[#E5C158] font-bold mt-0.5">
-                      HLV
-                    </span>
-                  </div>
-                  <div>
-                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#E5C158] text-[#1F3B25] text-[11px] font-bold mb-1">
-                      ★ ${coach.experience}
-                    </span>
-                    <h3 class="text-lg sm:text-xl font-bold font-heading text-[#F8F7F2]">
-                      ${coach.name}
-                    </h3>
-                    <p class="text-xs text-[#E3EAE4]/90 mt-0.5">
-                      ${coach.role}
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Nội dung Thành tích & Chuyên môn -->
-              <div class="p-6 space-y-4">
-                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-[#24452B]/8 dark:bg-white/10 text-[#24452B] dark:text-[#E5C158] text-xs font-bold">
-                  <i data-lucide="sparkles" class="w-4 h-4 text-[#D95D43] shrink-0"></i>
-                  <span>Chuyên môn: ${coach.specialty}</span>
-                </div>
-
-                <div>
-                  <h4 class="text-xs font-bold uppercase tracking-wider text-[#5C6F63] dark:text-[#B6C4B9] mb-2">
-                    Danh hiệu &amp; thành tích nổi bật:
-                  </h4>
-                  <ul class="space-y-1.5">
-                    ${coach.achievements
-                      .map(
-                        (ach) => `
-                      <li class="flex items-start gap-2 text-xs sm:text-sm text-[#34463B] dark:text-[#E3EAE4]">
-                        <span class="text-[#E5C158] font-bold">🏆</span>
-                        <span>${ach}</span>
-                      </li>
-                    `
-                      )
-                      .join("")}
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            <!-- Phương châm giảng dạy -->
-            <div class="px-6 pb-6 pt-2">
-              <div class="p-4 rounded-xl bg-[#FAF9F5] dark:bg-[#18221B] border-l-4 border-[#E5C158] text-xs sm:text-sm italic text-[#34463B] dark:text-[#E3EAE4]">
-                ${coach.motto}
-              </div>
-            </div>
-          </article>
-        `;
-      })
-      .join("");
+  if (window.BrightChessCoaches && typeof window.BrightChessCoaches.init === "function") {
+    window.BrightChessCoaches.init(data?.coaches || [], refreshIcons);
   }
 
   /* ------------------------------------------------------------------------

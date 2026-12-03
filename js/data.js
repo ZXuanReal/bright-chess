@@ -305,68 +305,104 @@ window.BRIGHT_CHESS_DATA = {
   ],
 
   /* ------------------------------------------------------------------------
-     ĐỘI NGŨ HUẤN LUYỆN VIÊN (COACHES)
+     ĐỘI NGŨ HUẤN LUYỆN VIÊN CHÍNH THỨC (DỮ LIỆU CHUẨN BRIGHT CHESS)
      ------------------------------------------------------------------------ */
   coaches: [
     {
-      id: "coach-1",
-      name: "HLV Nguyễn Minh Khôi",
-      role: "Huấn luyện viên trưởng • Khối Trung cấp & Nâng cao (LEVEL 5 – LEVEL 8)",
-      experience: "3+ năm kinh nghiệm giảng dạy trẻ em",
-      achievements: [
-        "Huy chương Vàng giải Cờ vua trẻ toàn quốc",
-        "Kiện tướng cờ vua cấp Thành phố",
-        "Bồi dưỡng hơn 25 học viên đạt giải cấp Quận & TP. Hồ Chí Minh"
+      id: "coach-mvc",
+      name: "Mai Văn Chiến",
+      initials: "MVC",
+      position: "Founder – Trung tâm Cờ vua Bright Chess",
+      isFounder: true,
+      avatarUrl: "",
+      watermark: "♔",
+      experience: [
+        "4 năm kinh nghiệm gia sư giáo dục tại eTeacher.",
+        "Từng trực tiếp giảng dạy cờ vua tại Trung tâm Kapla và CLB Chess Master."
       ],
-      motto: "“Mỗi ván cờ là một bài học về sự điềm tĩnh. Tôi luôn hướng dẫn các em suy nghĩ thấu đáo trước khi chạm vào quân cờ.”",
-      specialty: "Chiến lược trung cuộc & khai cuộc thi đấu",
-      avatarInitials: "MK",
-      badgeColor: "#E5C158"
+      achievements: [],
+      tags: []
     },
     {
-      id: "coach-2",
-      name: "HLV Trần Hoàng Bảo Ngọc",
-      role: "Huấn luyện viên chuyên trách • Khối Vỡ lòng & Cơ bản (LEVEL 1 – LEVEL 4)",
-      experience: "3 năm kinh nghiệm giảng dạy cờ vua thiếu nhi",
+      id: "coach-nnpq",
+      name: "Nguyễn Ngọc Phương Quyên",
+      initials: "NNPQ",
+      position: "Huấn luyện viên Cờ vua",
+      isFounder: false,
+      avatarUrl: "",
+      watermark: "♕",
+      experience: [],
       achievements: [
-        "Huy chương Bạc giải Cờ vua sinh viên toàn quốc",
-        "Huy chương Vàng giải Cờ vua TP. Hồ Chí Minh mở rộng",
-        "Chứng chỉ Huấn luyện viên cờ vua học đường"
+        {
+          medal: "HCV",
+          text: "Huy chương Vàng Đồng đội – Hội khỏe Phù Đổng Toàn quốc 2024."
+        },
+        {
+          medal: "HCB",
+          text: "Huy chương Bạc Cá nhân – Hội khỏe Phù Đổng Toàn quốc 2024."
+        },
+        {
+          medal: "HCĐ",
+          text: "Hạng III Cá nhân – Giải Vô địch Cờ vua Nhanh Cúp “Tài năng trẻ” Mở rộng lần thứ III (2018)."
+        }
       ],
-      motto: "“Với trẻ nhỏ từ 4 tuổi trở lên, niềm vui khám phá chính là chìa khóa mở ra sự tập trung và tư duy logic.”",
-      specialty: "Phương pháp giảng dạy trẻ từ 4 – 8 tuổi",
-      avatarInitials: "BN",
-      badgeColor: "#D95D43"
+      tags: ["national"]
     },
     {
-      id: "coach-3",
-      name: "HLV Lê Quốc Tuấn",
-      role: "Huấn luyện viên chiến thuật • Khối Cơ bản & Trung cấp (LEVEL 3 – LEVEL 6)",
-      experience: "2,5+ năm kinh nghiệm giảng dạy & dẫn dắt giải đấu",
-      achievements: [
-        "Giải Nhất cờ nhanh giải Cờ vua cấp Tỉnh/Thành phố",
-        "Top 5 giải Cờ vua các đấu thủ mạnh khu vực phía Nam",
-        "Trọng tài & điều phối chuyên môn tại Bright Chess"
+      id: "coach-npn",
+      name: "Nguyễn Phương Ngân",
+      initials: "NPN",
+      position: "Huấn luyện viên Cờ vua",
+      isFounder: false,
+      avatarUrl: "",
+      watermark: "♘",
+      experience: [
+        "2 năm kinh nghiệm Huấn luyện viên tại CLB Chess Master.",
+        "3 năm kinh nghiệm trợ giảng tại trường Tiểu học."
       ],
-      motto: "“Chiến thắng ý nghĩa nhất không phải là thắng đối thủ yếu hơn, mà là vượt qua sự nóng vội của chính bản thân.”",
-      specialty: "Đòn phối hợp chiến thuật & tàn cuộc thực chiến",
-      avatarInitials: "QT",
-      badgeColor: "#68B678"
+      achievements: [
+        {
+          medal: "HCĐ",
+          text: "Huy chương Đồng Cá nhân – Hội khỏe Phù Đổng Toàn quốc 2024."
+        },
+        {
+          medal: "HCĐ",
+          text: "Huy chương Đồng Đồng đội – Giải Cờ vua Trẻ Toàn quốc 2015."
+        },
+        {
+          medal: "HCĐ",
+          text: "Huy chương Đồng Cờ siêu chớp – Giải Cúp CLB Quốc gia."
+        }
+      ],
+      tags: ["national", "elementary"]
     },
     {
-      id: "coach-4",
-      name: "HLV Phạm Gia Hân",
-      role: "Huấn luyện viên khối Vỡ lòng & Lớp trực tuyến tương tác cao",
-      experience: "2+ năm kinh nghiệm giảng dạy trực tiếp & trực tuyến",
-      achievements: [
-        "Huy chương Đồng giải Cờ vua trẻ toàn quốc",
-        "Nhiều năm đạt Huy chương Vàng giải Cờ vua cấp Tỉnh",
-        "Chuyên trách ứng dụng công nghệ phân tích cờ vua trực quan"
+      id: "coach-btv",
+      name: "Bạch Triều Vĩ",
+      initials: "BTV",
+      position: "Huấn luyện viên Cờ vua",
+      isFounder: false,
+      avatarUrl: "",
+      watermark: "♘",
+      experience: [
+        "2–3 năm kinh nghiệm Huấn luyện viên tại CLB Cờ vua Sài Gòn (CVSG) và CLB Chess Master.",
+        "Trực tiếp đào tạo học viên đạt thành tích cấp CLB, Thành phố và Quốc gia."
       ],
-      motto: "“Dù học trực tiếp tại lớp hay trực tuyến từ xa, mỗi học viên đều nhận được sự khích lệ và đồng hành sát sao.”",
-      specialty: "Giảng dạy trực quan trên Smart TV & lớp học trực tuyến",
-      avatarInitials: "GH",
-      badgeColor: "#E5C158"
+      achievements: [
+        {
+          medal: "HCV",
+          text: "Huy chương Vàng Bảng Challenger – Giải Cần Thơ ChessKid Mở rộng 2025."
+        },
+        {
+          medal: "HCV",
+          text: "Huy chương Vàng – Giải Cờ vua Đại học Ngân hàng TP.HCM."
+        },
+        {
+          medal: "HCĐ",
+          text: "Huy chương Đồng – Giải Cờ vua Trẻ Quốc gia 2025 (Bảng U20)."
+        }
+      ],
+      tags: ["national"]
     }
   ],
 

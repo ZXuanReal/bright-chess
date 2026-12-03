@@ -52,7 +52,7 @@
 }
 
 @media (min-width: 1024px) {
-  [data-seasonal-theme="christmas"] #trang-chu {
+  [data-seasonal-theme="christmas"] #trang-chu:not(.hidden) {
     min-height: calc(100vh - 65px);
     padding-top: 1.25rem;
     padding-bottom: 2.25rem;
