@@ -314,11 +314,12 @@ window.BRIGHT_CHESS_DATA = {
       initials: "MVC",
       position: "Founder – Trung tâm Cờ vua Bright Chess",
       isFounder: true,
-      avatarUrl: "",
+      avatarUrl: "assets/maivanchien.jpg",
       watermark: "♔",
       experience: [
         "4 năm kinh nghiệm gia sư giáo dục tại eTeacher.",
-        "Từng trực tiếp giảng dạy cờ vua tại Trung tâm Kapla và CLB Chess Master."
+        "Từng trực tiếp giảng dạy cờ vua tại Trung tâm Kapla và CLB Chess Master.",
+        "Quản lý vận hành trung tâm."
       ],
       achievements: [],
       tags: []
@@ -329,9 +330,11 @@ window.BRIGHT_CHESS_DATA = {
       initials: "NNPQ",
       position: "Huấn luyện viên Cờ vua",
       isFounder: false,
-      avatarUrl: "",
+      avatarUrl: "assets/NGUUYENNGOCPHUONGQUYEN.jpg",
       watermark: "♕",
-      experience: [],
+      experience: [
+        "Có kinh nghiệm dạy cờ vua tại CVSG 1,5 năm."
+      ],
       achievements: [
         {
           medal: "HCV",
@@ -354,7 +357,7 @@ window.BRIGHT_CHESS_DATA = {
       initials: "NPN",
       position: "Huấn luyện viên Cờ vua",
       isFounder: false,
-      avatarUrl: "",
+      avatarUrl: "assets/NGUEYNPHUONGNGAN.jpg",
       watermark: "♘",
       experience: [
         "2 năm kinh nghiệm Huấn luyện viên tại CLB Chess Master.",
@@ -382,7 +385,7 @@ window.BRIGHT_CHESS_DATA = {
       initials: "BTV",
       position: "Huấn luyện viên Cờ vua",
       isFounder: false,
-      avatarUrl: "",
+      avatarUrl: "assets/BACHTRIEUVI.jpg",
       watermark: "♘",
       experience: [
         "2–3 năm kinh nghiệm Huấn luyện viên tại CLB Cờ vua Sài Gòn (CVSG) và CLB Chess Master.",

@@ -28,7 +28,9 @@
       "Trung tâm Kapla",
       "CLB Chess Master",
       "CLB Cờ vua Sài Gòn (CVSG)",
-      "trường Tiểu học"
+      "CVSG 1,5 năm",
+      "trường Tiểu học",
+      "Quản lý vận hành trung tâm"
     ];
     highlights.forEach((phrase) => {
       const escapedPhrase = escapeHtml(phrase);
