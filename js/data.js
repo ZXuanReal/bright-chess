@@ -357,7 +357,7 @@ window.BRIGHT_CHESS_DATA = {
       initials: "NPN",
       position: "Huấn luyện viên Cờ vua",
       isFounder: false,
-      avatarUrl: "assets/NGUEYNPHUONGNGAN.jpg",
+      avatarUrl: "assets/NGUYENPHUONNGAN.jpg",
       watermark: "♘",
       experience: [
         "2 năm kinh nghiệm Huấn luyện viên tại CLB Chess Master.",
