@@ -490,6 +490,18 @@ html.dark .coach-exp-item strong {
   border: 1px solid #D97706;
 }
 
+.coach-medal-badge--summary {
+  background-color: var(--coach-primary-light);
+  color: #214225;
+  border: 1px solid rgba(33, 66, 37, 0.18);
+}
+
+html.dark .coach-medal-badge--summary {
+  background-color: rgba(249, 208, 41, 0.14);
+  color: #F9D029;
+  border-color: rgba(249, 208, 41, 0.3);
+}
+
 /* Bottom CTA Banner */
 .coaches-cta-banner {
   position: relative;

@@ -347,6 +347,10 @@ window.BRIGHT_CHESS_DATA = {
         {
           medal: "HCĐ",
           text: "Hạng III Cá nhân – Giải Vô địch Cờ vua Nhanh Cúp “Tài năng trẻ” Mở rộng lần thứ III (2018)."
+        },
+        {
+          medal: "",
+          text: "Đạt nhiều thành tích cấp Tỉnh."
         }
       ],
       tags: ["national"]
@@ -355,7 +359,8 @@ window.BRIGHT_CHESS_DATA = {
       id: "coach-npn",
       name: "Nguyễn Phương Ngân",
       initials: "NPN",
-      position: "Huấn luyện viên Cờ vua",
+      position: "CEO – Huấn luyện viên Cờ vua",
+      roleBadge: "CEO",
       isFounder: false,
       avatarUrl: "assets/NGUYENPHUONNGAN.jpg",
       watermark: "♘",
@@ -376,6 +381,10 @@ window.BRIGHT_CHESS_DATA = {
         {
           medal: "HCĐ",
           text: "Huy chương Đồng Cờ siêu chớp – Giải Cúp CLB Quốc gia."
+        },
+        {
+          medal: "",
+          text: "Đạt nhiều thành tích cấp Tỉnh, Thành phố."
         }
       ],
       tags: ["national", "elementary"]
@@ -405,6 +414,10 @@ window.BRIGHT_CHESS_DATA = {
         {
           medal: "HCĐ",
           text: "Huy chương Đồng – Giải Cờ vua Trẻ Quốc gia 2025 (Bảng U20)."
+        },
+        {
+          medal: "",
+          text: "Đạt nhiều thành tích cấp Tỉnh."
         }
       ],
       tags: ["national"]

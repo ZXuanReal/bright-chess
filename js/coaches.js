@@ -77,8 +77,14 @@
   }
 
   function renderCoachInfo(coach) {
-    const founderHtml = coach.isFounder
-      ? `<span class="coach-founder-badge"><span aria-hidden="true">★</span><span>FOUNDER</span></span>`
+    const badgeLabel =
+      typeof coach.roleBadge === "string" && coach.roleBadge.trim() !== ""
+        ? coach.roleBadge.trim()
+        : coach.isFounder
+        ? "FOUNDER"
+        : "";
+    const roleBadgeHtml = badgeLabel
+      ? `<span class="coach-founder-badge"><span aria-hidden="true">★</span><span>${escapeHtml(badgeLabel)}</span></span>`
       : "";
     const subtitleHtml =
       typeof coach.subtitle === "string" && coach.subtitle.trim() !== ""
@@ -87,7 +93,7 @@
 
     return `
       <div class="coach-identity">
-        ${founderHtml}
+        ${roleBadgeHtml}
         <h3 class="coach-name">${escapeHtml(coach.name)}</h3>
         <p class="coach-position">${escapeHtml(coach.position)}</p>
         ${subtitleHtml}
@@ -123,7 +129,16 @@
   }
 
   function renderMedalBadge(medal) {
-    const code = String(medal || "").trim().toUpperCase();
+    const raw = String(medal || "").trim();
+    if (!raw) {
+      return `
+        <span class="coach-medal-badge coach-medal-badge--summary" aria-label="Thành tích nổi bật">
+          <i data-lucide="award" class="w-3.5 h-3.5 shrink-0" aria-hidden="true"></i>
+        </span>
+      `;
+    }
+
+    const code = raw.toUpperCase();
     let modifier = "coach-medal-badge--gold";
     let label = "HCV";
 
