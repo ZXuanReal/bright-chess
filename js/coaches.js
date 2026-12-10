@@ -80,12 +80,17 @@
     const founderHtml = coach.isFounder
       ? `<span class="coach-founder-badge"><span aria-hidden="true">★</span><span>FOUNDER</span></span>`
       : "";
+    const subtitleHtml =
+      typeof coach.subtitle === "string" && coach.subtitle.trim() !== ""
+        ? `<p class="coach-subtitle">${escapeHtml(coach.subtitle.trim())}</p>`
+        : "";
 
     return `
       <div class="coach-identity">
         ${founderHtml}
         <h3 class="coach-name">${escapeHtml(coach.name)}</h3>
         <p class="coach-position">${escapeHtml(coach.position)}</p>
+        ${subtitleHtml}
       </div>
     `;
   }

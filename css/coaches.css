@@ -326,6 +326,26 @@ html.dark .coach-name {
   margin-top: 4px;
 }
 
+.coach-subtitle {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 6px;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  background-color: var(--coach-primary-light);
+  color: #214225;
+  border: 1px solid rgba(33, 66, 37, 0.14);
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+html.dark .coach-subtitle {
+  background-color: rgba(249, 208, 41, 0.14);
+  color: #F9D029;
+  border-color: rgba(249, 208, 41, 0.3);
+}
+
 /* Divider */
 .coach-divider {
   border: 0;

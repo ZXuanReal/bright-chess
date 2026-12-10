@@ -361,7 +361,8 @@ window.BRIGHT_CHESS_DATA = {
       watermark: "♘",
       experience: [
         "2 năm kinh nghiệm Huấn luyện viên tại CLB Chess Master.",
-        "3 năm kinh nghiệm trợ giảng tại trường Tiểu học."
+        "3 năm kinh nghiệm trợ giảng tại trường Tiểu học.",
+        "Trực tiếp đào tạo học viên đạt thành tích cấp CLB, Thành phố."
       ],
       achievements: [
         {
@@ -384,6 +385,7 @@ window.BRIGHT_CHESS_DATA = {
       name: "Bạch Triều Vĩ",
       initials: "BTV",
       position: "Huấn luyện viên Cờ vua",
+      subtitle: "Vận động viên Cấp 2",
       isFounder: false,
       avatarUrl: "assets/BACHTRIEUVI.jpg",
       watermark: "♘",
