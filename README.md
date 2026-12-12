@@ -1,4 +1,4 @@
-# ♟️ Website Trung tâm Cờ vua Bright Chess (Bright Chess Academy)
+# ♟️ Website Trung tâm Cờ vua Bright Chess 
 
 > **Khẩu hiệu thương hiệu:** *"THINK BRIGHTER, MOVE BETTER – MỘT NƯỚC CỜ, VẠN TƯ DUY"*  
 > **Độ tuổi tuyển sinh:** Dành cho trẻ từ 4 tuổi trở lên  
