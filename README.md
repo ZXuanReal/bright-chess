@@ -5,6 +5,7 @@
 > **Hình thức đào tạo:** Học trực tiếp tại trung tâm & học trực tuyến (90 phút/buổi • 02 buổi/tuần)
 
 Website đã deploy tại : https://bright-chess.vercel.app/#trang-chu 
+Cap nhat day du thong tin cua dan hlv
 ---
 
 ## 1. Cấu trúc dự án
