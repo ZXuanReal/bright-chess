@@ -2,7 +2,7 @@
 
 > **Khẩu hiệu thương hiệu:** *"THINK BRIGHTER, MOVE BETTER – MỘT NƯỚC CỜ, VẠN TƯ DUY"*  
 > **Độ tuổi tuyển sinh:** Dành cho trẻ từ 4 tuổi trở lên  
-> **Hình thức đào tạo:** Học trực tiếp tại trung tâm & học trực tuyến (90 phút/buổi • 02 buổi/tuần)
+> **Hình thức đào tạo:** Học trực tiếp tại trung tâm & học trực tuyến (90 phút/buổi • 02 buổi/tuần), Học trực tuyến kèm 1vs1 , học trực tuyến theo nhóm, đào tạo thi đấu chuyên nghiệp.
 
 Website đã deploy tại : https://bright-chess.vercel.app/#trang-chu 
 Cap nhat day du thong tin cua dan hlv
