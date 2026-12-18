@@ -6,6 +6,7 @@
 
 Website đã deploy tại : https://bright-chess.vercel.app/#trang-chu 
 Cap nhat day du thong tin cua dan hlv
+Con chinh sua them nhieu nua
 ---
 
 ## 1. Cấu trúc dự án
